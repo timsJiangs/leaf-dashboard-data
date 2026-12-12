@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12 15:15",
+  "updated_at": "2026-12-12 16:28",
   "date_label": "2026年12月12日",
   "weekday": "星期六",
   "weather": [
@@ -8,17 +8,19 @@
       "name": "深圳",
       "subtitle": "Shenzhen",
       "temp": "22°C",
-      "condition": "阴",
+      "condition": "局部多云",
       "range": "14° / 22°",
-      "local_time": "15:15"
+      "forecast": "明日 17° / 25°",
+      "local_time": "16:15"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "8°C",
+      "temp": "7°C",
       "condition": "晴",
-      "range": "7° / 13°",
-      "local_time": "23:15"
+      "range": "6° / 14°",
+      "forecast": "明日 5° / 14°",
+      "local_time": "00:15"
     },
     {
       "name": "伦敦",
@@ -26,7 +28,8 @@
       "temp": "2°C",
       "condition": "阴",
       "range": "0° / 10°",
-      "local_time": "07:15"
+      "forecast": "明日 7° / 11°",
+      "local_time": "08:15"
     }
   ],
   "stocks": [
@@ -35,66 +38,74 @@
       "name": "纳斯达克",
       "price": "23,587.96",
       "change_pct": "+1.09%",
-      "up": true
+      "up": true,
+      "prev_close": "23,334.34"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
       "price": "127.53",
       "change_pct": "+1.56%",
-      "up": true
+      "up": true,
+      "prev_close": "125.57"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
       "price": "338.65",
       "change_pct": "-0.81%",
-      "up": false
+      "up": false,
+      "prev_close": "341.43"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
       "price": "439.91",
       "change_pct": "-0.38%",
-      "up": false
+      "up": false,
+      "prev_close": "441.60"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
       "price": "268.85",
       "change_pct": "-1.15%",
-      "up": false
+      "up": false,
+      "prev_close": "271.98"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
       "price": "252.39",
       "change_pct": "+1.00%",
-      "up": true
+      "up": true,
+      "prev_close": "249.89"
     },
     {
       "symbol": "META",
       "name": "Meta",
       "price": "687.34",
       "change_pct": "+5.85%",
-      "up": true
+      "up": true,
+      "prev_close": "649.34"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
       "price": "349.17",
       "change_pct": "+0.37%",
-      "up": true
+      "up": true,
+      "prev_close": "347.87"
     }
   ],
   "news": [
     {
-      "title": "《007：初露锋芒》游戏全球销量突破 500 万份：DLC「阿列夫之王」2027 年 2 月推出",
-      "summary": "IT之家 12 月 12 日消息，12 月 10 日，IO Interactive 与亚马逊米高梅工作室宣布，《007：初露锋芒》游戏自 2026 年 5 月 27 日发售以来全球…"
+      "title": "男子被解雇时个人手机遭公司远程格式化，法院判决公司书面道歉并赔偿",
+      "summary": "IT之家 12 月 12 日消息，12 月 9 日，上海高院官方公众号发布一起个人信息权益纠纷案例。上海市黄浦区人民法院审理认定，公司在解除劳动合同会议期间远程将员工自购手机恢复出…"
     },
     {
-      "title": "全球公开招标胜出，比亚迪拿下丰田汽车零部件订单",
-      "summary": "IT之家 12 月 12 日消息，据韩媒 Edaily 当地时间 12 月 10 日报道，比亚迪高级副总裁兼弗迪动力董事长罗红斌 12 月 3 日表示，上个月（IT之家注：即 11…"
+      "title": "2027 款长安星卡 PLUS 皮卡上市：5.29 万元起",
+      "summary": "IT之家 12 月 12 日消息，长安凯程旗下长安星卡 PLUS 2027 款正式上市，共推出 4 款车型，官方指导价 5.29 万元起，购车用户可享 2 年 3 万 0 息金融礼…"
     },
     {
       "title": "微视频｜“新”在中国",
