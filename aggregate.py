@@ -307,6 +307,31 @@ def fetch_todos():
         return []
 
 
+def fetch_schedule():
+    import os
+    if not os.path.exists("schedule.json"):
+        return []
+    try:
+        with open("schedule.json", encoding="utf-8") as f:
+            data = json.load(f)
+        if not isinstance(data, list):
+            return []
+        out = []
+        for item in data:
+            if isinstance(item, dict) and item.get("title"):
+                out.append({
+                    "time": str(item.get("time", "")),
+                    "title": str(item.get("title")),
+                    "location": str(item.get("location", "")),
+                    "prep": str(item.get("prep", "")),
+                    "note": str(item.get("note", "")),
+                })
+        return out
+    except Exception as e:
+        print(f"[warn] schedule.json 解析失败: {e}", file=sys.stderr)
+        return []
+
+
 # ---------------------------------------------------------------------------
 # 主流程
 # ---------------------------------------------------------------------------
@@ -323,6 +348,7 @@ def main():
         "news": fetch_news(),
         "history": fetch_history(),
         "todos": fetch_todos(),
+        "schedule": fetch_schedule(),
     }
     out = json.dumps(data, ensure_ascii=False, indent=2)
 
