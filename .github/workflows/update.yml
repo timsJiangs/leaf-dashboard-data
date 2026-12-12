@@ -2,8 +2,8 @@ name: Update dashboard data
 
 on:
   schedule:
-    # UTC 时间；对应北京时间 08:00 / 12:00 / 18:00 / 22:00（设备活跃窗口 08:00-22:00）
-    - cron: "0 0,4,10,14 * * *"
+    # UTC 时间；对应北京时间 09:00 / 13:00 / 17:00 / 21:00
+    - cron: "0 1,5,9,13 * * *"
   workflow_dispatch: {}
 
 permissions:
