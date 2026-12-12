@@ -59,7 +59,7 @@ NEWS_FEEDS = [
     {"url": "https://www.ithome.com/rss/", "take": 2},
     {"url": "http://www.xinhuanet.com/politics/news_politics.xml", "take": 1},
 ]
-NEWS_COUNT = 3
+NEWS_COUNT = 6
 NEWS_SUMMARY_LEN = 90  # 摘要最大字符数
 
 HISTORY_COUNT = 2  # 历史上的今天条数
@@ -282,6 +282,32 @@ def fetch_history():
 
 
 # ---------------------------------------------------------------------------
+# 待办 / 倒数日（从仓库内可选的 todos.json 读取，便于用户直接编辑）
+# ---------------------------------------------------------------------------
+
+def fetch_todos():
+    import os
+    if not os.path.exists("todos.json"):
+        return []
+    try:
+        with open("todos.json", encoding="utf-8") as f:
+            data = json.load(f)
+        if not isinstance(data, list):
+            return []
+        out = []
+        for item in data:
+            if isinstance(item, dict) and item.get("label"):
+                out.append({
+                    "label": str(item.get("label")),
+                    "date": str(item.get("date", "")),
+                })
+        return out
+    except Exception as e:
+        print(f"[warn] todos.json 解析失败: {e}", file=sys.stderr)
+        return []
+
+
+# ---------------------------------------------------------------------------
 # 主流程
 # ---------------------------------------------------------------------------
 
@@ -296,6 +322,7 @@ def main():
         "stocks": fetch_stocks(),
         "news": fetch_news(),
         "history": fetch_history(),
+        "todos": fetch_todos(),
     }
     out = json.dumps(data, ensure_ascii=False, indent=2)
 
