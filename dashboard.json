@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12 16:34",
+  "updated_at": "2026-12-12 16:46",
   "date_label": "2026年12月12日",
   "weekday": "星期六",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "22°C",
-      "condition": "局部多云",
+      "temp": "21°C",
+      "condition": "阴",
       "range": "14° / 22°",
       "forecast": "明日 17° / 25°",
-      "local_time": "16:30"
+      "local_time": "16:45"
     },
     {
       "name": "旧金山",
@@ -20,16 +20,16 @@
       "condition": "晴",
       "range": "6° / 14°",
       "forecast": "明日 5° / 14°",
-      "local_time": "00:30"
+      "local_time": "00:45"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
       "temp": "2°C",
       "condition": "阴",
-      "range": "0° / 10°",
+      "range": "0° / 11°",
       "forecast": "明日 7° / 11°",
-      "local_time": "08:30"
+      "local_time": "08:45"
     }
   ],
   "stocks": [
@@ -134,6 +134,29 @@
     {
       "label": "项目上线",
       "date": "2026-12-31"
+    }
+  ],
+  "schedule": [
+    {
+      "time": "09:30",
+      "title": "团队周会",
+      "location": "线上会议",
+      "prep": "整理上周进度、准备议题清单",
+      "note": "提前 10 分钟调试麦克风"
+    },
+    {
+      "time": "14:00",
+      "title": "客户沟通",
+      "location": "会议室 A",
+      "prep": "带好报价单和合同草稿",
+      "note": "确认对方参会人名单"
+    },
+    {
+      "time": "16:30",
+      "title": "代码评审",
+      "location": "工位",
+      "prep": "提前看完 PR #42",
+      "note": "重点看并发部分"
     }
   ]
 }
