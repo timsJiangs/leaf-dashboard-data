@@ -128,7 +128,7 @@ def fetch_weather():
             f"?latitude={city['lat']}&longitude={city['lon']}"
             "&current=temperature_2m,weather_code"
             "&daily=temperature_2m_max,temperature_2m_min"
-            "&timezone=auto&forecast_days=1"
+            "&timezone=auto&forecast_days=2"
         )
         text = http_get(url)
         if not text:
@@ -143,6 +143,11 @@ def fetch_weather():
             code = cur.get("weather_code", 0)
             tmax = daily.get("temperature_2m_max", [0])[0]
             tmin = daily.get("temperature_2m_min", [0])[0]
+            tmax_list = daily.get("temperature_2m_max", [0])
+            tmin_list = daily.get("temperature_2m_min", [0])
+            forecast = ""
+            if len(tmax_list) > 1 and len(tmin_list) > 1:
+                forecast = f"明日 {round(tmin_list[1])}° / {round(tmax_list[1])}°"
             # 当地时间：取 current.time 的 HH:MM
             t = cur.get("time", "")  # 形如 2026-12-12T14:00
             local_time = t[11:16] if len(t) >= 16 else "--"
@@ -152,6 +157,7 @@ def fetch_weather():
                 "temp": f"{temp}°C",
                 "condition": WMO_CN.get(code, "多云"),
                 "range": f"{round(tmin)}° / {round(tmax)}°",
+                "forecast": forecast,
                 "local_time": local_time,
             })
         except Exception as e:
@@ -192,6 +198,7 @@ def fetch_stocks():
         try:
             price = float(fields[3])
             pct = float(fields[32])
+            prev = float(fields[4])
             price_str = f"{price:,.2f}"
             results.append({
                 "symbol": s["symbol"],
@@ -199,6 +206,7 @@ def fetch_stocks():
                 "price": price_str,
                 "change_pct": f"{pct:+.2f}%",
                 "up": pct >= 0,
+                "prev_close": f"{prev:,.2f}",
             })
         except (ValueError, IndexError) as e:
             print(f"[warn] 行情解析失败 {s['symbol']}: {e}", file=sys.stderr)
