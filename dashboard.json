@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-12 14:17",
+  "date_label": "2026年12月12日",
+  "weekday": "星期六",
+  "weather": [
+    {
+      "name": "深圳",
+      "subtitle": "Shenzhen",
+      "temp": "21°C",
+      "condition": "阴",
+      "range": "14° / 21°",
+      "local_time": "14:15"
+    },
+    {
+      "name": "旧金山",
+      "subtitle": "San Francisco",
+      "temp": "8°C",
+      "condition": "局部多云",
+      "range": "7° / 13°",
+      "local_time": "22:15"
+    },
+    {
+      "name": "伦敦",
+      "subtitle": "London",
+      "temp": "2°C",
+      "condition": "阴",
+      "range": "0° / 10°",
+      "local_time": "06:15"
+    }
+  ],
+  "stocks": [
+    {
+      "symbol": "NASDAQ",
+      "name": "纳斯达克",
+      "price": "23,587.96",
+      "change_pct": "+1.09%",
+      "up": true
+    },
+    {
+      "symbol": "NVDA",
+      "name": "英伟达",
+      "price": "127.53",
+      "change_pct": "+1.56%",
+      "up": true
+    },
+    {
+      "symbol": "AAPL",
+      "name": "苹果",
+      "price": "338.65",
+      "change_pct": "-0.81%",
+      "up": false
+    },
+    {
+      "symbol": "MSFT",
+      "name": "微软",
+      "price": "439.91",
+      "change_pct": "-0.38%",
+      "up": false
+    },
+    {
+      "symbol": "GOOGL",
+      "name": "谷歌",
+      "price": "268.85",
+      "change_pct": "-1.15%",
+      "up": false
+    },
+    {
+      "symbol": "AMZN",
+      "name": "亚马逊",
+      "price": "252.39",
+      "change_pct": "+1.00%",
+      "up": true
+    },
+    {
+      "symbol": "META",
+      "name": "Meta",
+      "price": "687.34",
+      "change_pct": "+5.85%",
+      "up": true
+    },
+    {
+      "symbol": "TSLA",
+      "name": "特斯拉",
+      "price": "349.17",
+      "change_pct": "+0.37%",
+      "up": true
+    }
+  ],
+  "news": [
+    {
+      "title": "图灵奖得主赫尔曼等超 75 名专家联名呼吁：喊话 Anthropic 和 OpenAI 向研究人员开放前沿 AI 模型",
+      "summary": "IT之家 12 月 12 日消息，由全球超过 75 名密码学研究人员联署的公开声明于昨日（12 月 11 日）发布，呼吁 Anthropic 与 OpenAI 调整近期出台的限制措…"
+    },
+    {
+      "title": "鸿蒙智选创维热泵洗烘一体机 Pro 上架：提供 13kg 洗涤/ 9kg 烘干容量，接入华为智能家居生态，6499 元",
+      "summary": "IT之家 12 月 12 日消息，华为京东自营旗舰店现已上架鸿蒙智选创维热泵洗烘一体机 Pro 款，该产品集洗涤、烘干与衣物护理于一体的家用电器产品，支持洗烘双新一级能效标准，并具…"
+    },
+    {
+      "title": "微视频｜“新”在中国",
+      "summary": "新时代的中国，日新月异。"
+    }
+  ],
+  "history": [
+    {
+      "year": "1642",
+      "text": "荷兰航海家亚伯·塔斯曼发现新西兰"
+    },
+    {
+      "year": "1821",
+      "text": "法国著名作家居斯塔夫·福楼拜出生"
+    }
+  ]
+}

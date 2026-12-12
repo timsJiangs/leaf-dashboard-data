@@ -1,0 +1,303 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Leaf Dashboard 数据聚合脚本
+===========================
+
+抓取天气 / 美股行情 / 新闻 / 历史上的今天，清洗后输出 dashboard.json。
+所有数据源免费、无需 API key，仅依赖 Python 标准库。
+
+数据源：
+  - 天气         Open-Meteo          https://api.open-meteo.com
+  - 美股行情     腾讯行情             https://qt.gtimg.cn
+  - 新闻         IT之家 + 新华网 RSS
+  - 历史上的今天 百度百科             https://baike.baidu.com/cms/home/eventsOnHistory
+
+用法：
+  python3 aggregate.py [输出路径]
+  不传参数时输出到标准输出，便于 `python3 aggregate.py > dashboard.json`。
+"""
+
+import html
+import json
+import re
+import sys
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
+
+# ---------------------------------------------------------------------------
+# 配置
+# ---------------------------------------------------------------------------
+
+UA = "LeafDashboard/0.1 (aggregation script; contact: leaf-dashboard@example.com)"
+
+# 目标时区：设备在中国，日期/星期按北京时间算
+TZ = timezone(timedelta(hours=8))
+
+# 天气：三座城市（名称 / 英文名 / 经纬度）
+CITIES = [
+    {"name": "深圳", "subtitle": "Shenzhen", "lat": 22.5431, "lon": 114.0579},
+    {"name": "旧金山", "subtitle": "San Francisco", "lat": 37.7749, "lon": -122.4194},
+    {"name": "伦敦", "subtitle": "London", "lat": 51.5074, "lon": -0.1278},
+]
+
+# 行情：纳斯达克综合指数 + 美股七巨头（腾讯代码 / 展示名 / 展示代码）
+STOCKS = [
+    {"code": "usIXIC", "symbol": "NASDAQ", "name": "纳斯达克"},
+    {"code": "usNVDA", "symbol": "NVDA", "name": "英伟达"},
+    {"code": "usAAPL", "symbol": "AAPL", "name": "苹果"},
+    {"code": "usMSFT", "symbol": "MSFT", "name": "微软"},
+    {"code": "usGOOGL", "symbol": "GOOGL", "name": "谷歌"},
+    {"code": "usAMZN", "symbol": "AMZN", "name": "亚马逊"},
+    {"code": "usMETA", "symbol": "META", "name": "Meta"},
+    {"code": "usTSLA", "symbol": "TSLA", "name": "特斯拉"},
+]
+
+# 新闻 RSS 源（简体中文）
+NEWS_FEEDS = [
+    {"url": "https://www.ithome.com/rss/", "take": 2},
+    {"url": "http://www.xinhuanet.com/politics/news_politics.xml", "take": 1},
+]
+NEWS_COUNT = 3
+NEWS_SUMMARY_LEN = 90  # 摘要最大字符数
+
+HISTORY_COUNT = 2  # 历史上的今天条数
+
+# WMO 天气代码 -> 中文
+WMO_CN = {
+    0: "晴", 1: "大致晴朗", 2: "局部多云", 3: "阴",
+    45: "雾", 48: "雾凇",
+    51: "毛毛雨", 53: "毛毛雨", 55: "毛毛雨",
+    56: "冻毛毛雨", 57: "冻毛毛雨",
+    61: "小雨", 63: "中雨", 65: "大雨",
+    66: "冻雨", 67: "冻雨",
+    71: "小雪", 73: "中雪", 75: "大雪",
+    77: "雪粒",
+    80: "阵雨", 81: "阵雨", 82: "强阵雨",
+    85: "阵雪", 86: "阵雪",
+    95: "雷暴", 96: "雷暴伴冰雹", 99: "雷暴伴冰雹",
+}
+
+WEEKDAYS_CN = ["星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"]
+
+
+# ---------------------------------------------------------------------------
+# 基础工具
+# ---------------------------------------------------------------------------
+
+def http_get(url, timeout=20, decode="utf-8", headers=None):
+    """发起 GET 请求并返回解码后的文本。失败返回 None。"""
+    h = {"User-Agent": UA}
+    if headers:
+        h.update(headers)
+    req = urllib.request.Request(url, headers=h)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            raw = resp.read()
+    except Exception as e:
+        print(f"[warn] 请求失败 {url}: {e}", file=sys.stderr)
+        return None
+    for enc in (decode, "utf-8", "gbk"):
+        try:
+            return raw.decode(enc)
+        except (UnicodeDecodeError, LookupError):
+            continue
+    return raw.decode("utf-8", errors="ignore")
+
+
+def strip_html(s):
+    """去 HTML 标签、反转义实体、压缩空白。"""
+    if not s:
+        return ""
+    s = html.unescape(s)
+    s = re.sub(r"<[^>]+>", "", s)
+    s = re.sub(r"\s+", " ", s)
+    return s.strip()
+
+
+# ---------------------------------------------------------------------------
+# 天气
+# ---------------------------------------------------------------------------
+
+def fetch_weather():
+    results = []
+    for city in CITIES:
+        url = (
+            "https://api.open-meteo.com/v1/forecast"
+            f"?latitude={city['lat']}&longitude={city['lon']}"
+            "&current=temperature_2m,weather_code"
+            "&daily=temperature_2m_max,temperature_2m_min"
+            "&timezone=auto&forecast_days=1"
+        )
+        text = http_get(url)
+        if not text:
+            results.append({**city, "temp": "--", "condition": "--",
+                            "range": "--", "local_time": "--"})
+            continue
+        try:
+            d = json.loads(text)
+            cur = d.get("current", {})
+            daily = d.get("daily", {})
+            temp = round(cur.get("temperature_2m", 0))
+            code = cur.get("weather_code", 0)
+            tmax = daily.get("temperature_2m_max", [0])[0]
+            tmin = daily.get("temperature_2m_min", [0])[0]
+            # 当地时间：取 current.time 的 HH:MM
+            t = cur.get("time", "")  # 形如 2026-12-12T14:00
+            local_time = t[11:16] if len(t) >= 16 else "--"
+            results.append({
+                "name": city["name"],
+                "subtitle": city["subtitle"],
+                "temp": f"{temp}°C",
+                "condition": WMO_CN.get(code, "多云"),
+                "range": f"{round(tmin)}° / {round(tmax)}°",
+                "local_time": local_time,
+            })
+        except Exception as e:
+            print(f"[warn] 天气解析失败 {city['name']}: {e}", file=sys.stderr)
+            results.append({**city, "temp": "--", "condition": "--",
+                            "range": "--", "local_time": "--"})
+    return results
+
+
+# ---------------------------------------------------------------------------
+# 美股行情
+# ---------------------------------------------------------------------------
+
+def fetch_stocks():
+    codes = ",".join(s["code"] for s in STOCKS)
+    text = http_get(f"https://qt.gtimg.cn/q={codes}", decode="gbk")
+    if not text:
+        return []
+    lines = text.strip().split(";")
+    # code -> 字段列表
+    data = {}
+    for line in lines:
+        line = line.strip()
+        if not line or "=" not in line:
+            continue
+        # 形如 v_usNVDA="200~英伟达~NVDA.OQ~...";
+        m = re.match(r'v_([A-Za-z0-9.]+)="(.*)"', line)
+        if m:
+            data[m.group(1).lower()] = m.group(2).split("~")
+
+    results = []
+    for s in STOCKS:
+        fields = data.get(s["code"].lower())
+        if not fields or len(fields) < 33:
+            results.append({"symbol": s["symbol"], "name": s["name"],
+                            "price": "--", "change_pct": "--", "up": False})
+            continue
+        try:
+            price = float(fields[3])
+            pct = float(fields[32])
+            price_str = f"{price:,.2f}"
+            results.append({
+                "symbol": s["symbol"],
+                "name": s["name"],
+                "price": price_str,
+                "change_pct": f"{pct:+.2f}%",
+                "up": pct >= 0,
+            })
+        except (ValueError, IndexError) as e:
+            print(f"[warn] 行情解析失败 {s['symbol']}: {e}", file=sys.stderr)
+            results.append({"symbol": s["symbol"], "name": s["name"],
+                            "price": "--", "change_pct": "--", "up": False})
+    return results
+
+
+# ---------------------------------------------------------------------------
+# 新闻
+# ---------------------------------------------------------------------------
+
+def _clean_news_title(t):
+    return strip_html(t)
+
+def _clean_news_summary(d):
+    s = strip_html(d)
+    if len(s) > NEWS_SUMMARY_LEN:
+        s = s[:NEWS_SUMMARY_LEN].rstrip() + "…"
+    return s
+
+def fetch_news():
+    items = []
+    for feed in NEWS_FEEDS:
+        text = http_get(feed["url"])
+        if not text:
+            continue
+        try:
+            root = ET.fromstring(text)
+            feed_items = []
+            for item in root.iter("item"):
+                title = item.findtext("title") or ""
+                desc = item.findtext("description") or ""
+                title = _clean_news_title(title)
+                desc = _clean_news_summary(desc)
+                if title:
+                    feed_items.append({"title": title, "summary": desc})
+            items.extend(feed_items[:feed["take"]])
+        except ET.ParseError as e:
+            print(f"[warn] RSS 解析失败 {feed['url']}: {e}", file=sys.stderr)
+            continue
+    return items[:NEWS_COUNT]
+
+
+# ---------------------------------------------------------------------------
+# 历史上的今天
+# ---------------------------------------------------------------------------
+
+def fetch_history():
+    now = datetime.now(TZ)
+    month = now.month
+    day_key = f"{month:02d}{now.day:02d}"
+    url = f"https://baike.baidu.com/cms/home/eventsOnHistory/{month}.json"
+    text = http_get(url)
+    if not text:
+        return []
+    try:
+        d = json.loads(text)
+        events = d.get(str(month), {}).get(day_key, [])
+    except Exception as e:
+        print(f"[warn] 历史上的今天解析失败: {e}", file=sys.stderr)
+        return []
+
+    results = []
+    for ev in events:
+        year = ev.get("year", "")
+        title = strip_html(ev.get("title", ""))
+        if not title:
+            title = strip_html(ev.get("desc", ""))
+        if title and year:
+            results.append({"year": year, "text": title})
+    return results[:HISTORY_COUNT]
+
+
+# ---------------------------------------------------------------------------
+# 主流程
+# ---------------------------------------------------------------------------
+
+def main():
+    now = datetime.now(TZ)
+    data = {
+        "schema_version": 1,
+        "updated_at": now.strftime("%Y-%m-%d %H:%M"),
+        "date_label": f"{now.year}年{now.month}月{now.day}日",
+        "weekday": WEEKDAYS_CN[now.weekday()],
+        "weather": fetch_weather(),
+        "stocks": fetch_stocks(),
+        "news": fetch_news(),
+        "history": fetch_history(),
+    }
+    out = json.dumps(data, ensure_ascii=False, indent=2)
+
+    if len(sys.argv) > 1:
+        with open(sys.argv[1], "w", encoding="utf-8") as f:
+            f.write(out + "\n")
+        print(f"[ok] 已写入 {sys.argv[1]}", file=sys.stderr)
+    else:
+        print(out)
+
+
+if __name__ == "__main__":
+    main()
