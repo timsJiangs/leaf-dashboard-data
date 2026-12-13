@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12 16:46",
-  "date_label": "2026年12月12日",
-  "weekday": "星期六",
+  "updated_at": "2026-12-13 08:55",
+  "date_label": "2026年12月13日",
+  "weekday": "星期日",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "21°C",
-      "condition": "阴",
-      "range": "14° / 22°",
-      "forecast": "明日 17° / 25°",
-      "local_time": "16:45"
+      "temp": "22°C",
+      "condition": "毛毛雨",
+      "range": "15° / 25°",
+      "forecast": "明日 12° / 21°",
+      "local_time": "08:45"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "7°C",
+      "temp": "11°C",
       "condition": "晴",
-      "range": "6° / 14°",
-      "forecast": "明日 5° / 14°",
-      "local_time": "00:45"
+      "range": "5° / 14°",
+      "forecast": "明日 6° / 14°",
+      "local_time": "16:45"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "2°C",
-      "condition": "阴",
-      "range": "0° / 11°",
-      "forecast": "明日 7° / 11°",
-      "local_time": "08:45"
+      "temp": "11°C",
+      "condition": "小雨",
+      "range": "7° / 11°",
+      "forecast": "明日 8° / 13°",
+      "local_time": "00:45"
     }
   ],
   "stocks": [
@@ -100,12 +100,12 @@
   ],
   "news": [
     {
-      "title": "追觅旗下多家公司股权被冻结合计超 1300 万元，公司回应称系正常司法程序",
-      "summary": "IT之家 12 月 12 日消息，据界面新闻今日报道，追觅旗下多家公司在 11 月下旬至 12 月初新增了股权冻结记录。追觅方面回应称，相关股权冻结系诉讼过程中对方申请的财产保全措…"
+      "title": "英国父亲为孩子打造复古游戏主机 Skiva，用 3D 打印的 NFC 黑胶唱片实现自动存 / 读档",
+      "summary": "IT之家 12 月 13 日消息，据外媒 TweakTown 报道，英国伦敦一位父亲为孩子打造了一款复古游戏主机 Skiva。该设备以树莓派 5 为核心，使用内置 NFC 标签的…"
     },
     {
-      "title": "聚焦游戏赛道：realme 真我推出全新品牌口号“Own Your Game”",
-      "summary": "IT之家 12 月 12 日消息，真我 realme 副总裁、全球营销总裁徐起于 12 月 9 日在 X 上公布了 realme 真我全新品牌 Slogan“Own Your Ga…"
+      "title": "OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主执行多步骤任务",
+      "summary": "IT之家 12 月 13 日消息，OpenAI 解释了 Codex 的“持续模式”（Persistent Mode）是如何设计来处理多步骤任务的，而无需在每一步都等待新的提示词。“…"
     },
     {
       "title": "微视频｜“新”在中国",
@@ -114,12 +114,12 @@
   ],
   "history": [
     {
-      "year": "1642",
-      "text": "荷兰航海家亚伯·塔斯曼发现新西兰"
+      "year": "1553",
+      "text": "法国国王亨利四世出生"
     },
     {
-      "year": "1821",
-      "text": "法国著名作家居斯塔夫·福楼拜出生"
+      "year": "1678",
+      "text": "清朝皇帝雍正出生"
     }
   ],
   "todos": [
