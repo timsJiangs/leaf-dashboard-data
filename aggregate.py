@@ -20,11 +20,16 @@ Leaf Dashboard 数据聚合脚本
 
 import html
 import json
+import os
 import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, date, timezone, timedelta
+try:
+    from zoneinfo import ZoneInfo
+except ImportError:  # Python < 3.9 fallback
+    ZoneInfo = None
 
 # ---------------------------------------------------------------------------
 # 配置
@@ -307,8 +312,7 @@ def fetch_todos():
         return []
 
 
-def fetch_schedule():
-    import os
+def _fetch_schedule_from_json():
     if not os.path.exists("schedule.json"):
         return []
     try:
@@ -330,6 +334,311 @@ def fetch_schedule():
     except Exception as e:
         print(f"[warn] schedule.json 解析失败: {e}", file=sys.stderr)
         return []
+
+
+def _unfold_ics_lines(text):
+    """按 RFC 5545 展开折行（CRLF/LF 后跟空格或制表符）。"""
+    raw_lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    lines = []
+    for line in raw_lines:
+        if (line.startswith(" ") or line.startswith("\t")) and lines:
+            lines[-1] += line[1:]
+        else:
+            lines.append(line)
+    return lines
+
+
+def _unescape_ics_text(val):
+    if not val:
+        return ""
+    return (
+        val.replace("\\n", " ")
+        .replace("\\N", " ")
+        .replace("\\,", ",")
+        .replace("\\;", ";")
+        .replace("\\\\", "\\")
+        .strip()
+    )
+
+
+def _resolve_tz(tzid):
+    if not tzid:
+        return TZ
+    tzid_clean = tzid.strip().strip('"')
+    # 常见 Windows / Google 时区别名兜底
+    aliases = {
+        "China Standard Time": "Asia/Shanghai",
+        "Pacific Standard Time": "America/Los_Angeles",
+        "Eastern Standard Time": "America/New_York",
+        "UTC": "UTC",
+        "GMT": "UTC",
+    }
+    tz_name = aliases.get(tzid_clean, tzid_clean)
+    if ZoneInfo is not None:
+        try:
+            return ZoneInfo(tz_name)
+        except Exception:
+            pass
+    if tz_name in ("Asia/Shanghai", "Asia/Hong_Kong", "Asia/Taipei"):
+        return TZ
+    return TZ
+
+
+def _parse_ics_dt(raw_val, params):
+    """
+    解析 ICS 日期时间：
+    返回 (dt_or_date, is_all_day)。
+    - 全天事件（VALUE=DATE 或 8 位 YYYYMMDD）：返回 (datetime(y,m,d,0,0,tzinfo=TZ), True)
+    - 带时间事件：转换为 TZ（Asia/Shanghai），返回 (dt_in_tz, False)
+    """
+    val = raw_val.strip()
+    is_date_param = params.get("VALUE", "").upper() == "DATE"
+    if is_date_param or re.fullmatch(r"\d{8}", val):
+        try:
+            d = datetime.strptime(val[:8], "%Y%m%d")
+            return d.replace(tzinfo=TZ), True
+        except ValueError:
+            return None, False
+
+    m = re.fullmatch(r"(\d{8})T(\d{6})(Z?)", val)
+    if not m:
+        return None, False
+    dt_naive = datetime.strptime(m.group(1) + m.group(2), "%Y%m%d%H%M%S")
+    if m.group(3) == "Z":
+        dt = dt_naive.replace(tzinfo=timezone.utc).astimezone(TZ)
+    else:
+        tz = _resolve_tz(params.get("TZID"))
+        dt = dt_naive.replace(tzinfo=tz).astimezone(TZ)
+    return dt, False
+
+
+def _parse_ics_duration(dur_str):
+    """解析简单 ISO 8601 DURATION（如 PT1H30M, P1D）。"""
+    m = re.fullmatch(
+        r"P(?:(\d+)W)?(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?",
+        (dur_str or "").strip(),
+    )
+    if not m:
+        return None
+    weeks = int(m.group(1) or 0)
+    days = int(m.group(2) or 0)
+    hours = int(m.group(3) or 0)
+    minutes = int(m.group(4) or 0)
+    seconds = int(m.group(5) or 0)
+    return timedelta(weeks=weeks, days=days, hours=hours, minutes=minutes, seconds=seconds)
+
+
+def _rrule_matches_today(rrule_str, start_dt, target_date, exdates):
+    """
+    轻量 RRULE 判断（纯标准库，支持常见 DAILY / WEEKLY；
+    MONTHLY/YEARLY 或复杂 BYMONTHDAY/BYSETPOS 规则暂仅支持基础匹配，其余跳过）。
+    """
+    if target_date < start_dt.date() or target_date in exdates:
+        return False
+    parts = {}
+    for seg in rrule_str.split(";"):
+        if "=" in seg:
+            k, v = seg.split("=", 1)
+            parts[k.upper()] = v.upper()
+
+    freq = parts.get("FREQ")
+    if freq not in ("DAILY", "WEEKLY"):
+        return False
+
+    interval = max(1, int(parts.get("INTERVAL", "1") or "1"))
+    until_raw = parts.get("UNTIL")
+    if until_raw:
+        until_dt, _ = _parse_ics_dt(until_raw, {})
+        if until_dt and target_date > until_dt.date():
+            return False
+
+    count_raw = parts.get("COUNT")
+    max_count = int(count_raw) if count_raw and count_raw.isdigit() else None
+
+    if freq == "DAILY":
+        delta_days = (target_date - start_dt.date()).days
+        if delta_days % interval != 0:
+            return False
+        if max_count is not None and (delta_days // interval) >= max_count:
+            return False
+        return True
+
+    # WEEKLY
+    ical_days = {"MO": 0, "TU": 1, "WE": 2, "TH": 3, "FR": 4, "SA": 5, "SU": 6}
+    byday_raw = parts.get("BYDAY")
+    if byday_raw:
+        allowed_wd = [ical_days[d] for d in byday_raw.split(",") if d in ical_days]
+    else:
+        allowed_wd = [start_dt.weekday()]
+    if target_date.weekday() not in allowed_wd:
+        return False
+
+    start_week_mon = start_dt.date() - timedelta(days=start_dt.weekday())
+    target_week_mon = target_date - timedelta(days=target_date.weekday())
+    week_diff = (target_week_mon - start_week_mon).days // 7
+    if week_diff < 0 or week_diff % interval != 0:
+        return False
+
+    if max_count is not None:
+        # 估算到 target_date 为止的发生次数（含 start_dt 当天起）
+        occ = 0
+        for w in range(0, week_diff + 1, interval):
+            wk_mon = start_week_mon + timedelta(days=w * 7)
+            for wd in sorted(set(allowed_wd)):
+                cand = wk_mon + timedelta(days=wd)
+                if cand < start_dt.date() or cand > target_date:
+                    continue
+                occ += 1
+        if occ > max_count:
+            return False
+    return True
+
+
+def parse_ics_today(ics_text, target_date=None):
+    """
+    从 ICS 文本中解析目标日期（Asia/Shanghai，默认今天）的日程，
+    按开始时间排序返回 [{"time", "title", "location", "prep", "note"}, ...]。
+    """
+    if target_date is None:
+        target_date = datetime.now(TZ).date()
+
+    day_start = datetime(target_date.year, target_date.month, target_date.day, 0, 0, tzinfo=TZ)
+    day_end = day_start + timedelta(days=1)
+
+    events = []
+    cur = None
+    in_alarm = False
+    for line in _unfold_ics_lines(ics_text):
+        upper = line.strip().upper()
+        if upper == "BEGIN:VEVENT":
+            cur = {"exdates": set()}
+            in_alarm = False
+            continue
+        if upper == "END:VEVENT":
+            if cur is not None:
+                events.append(cur)
+            cur = None
+            in_alarm = False
+            continue
+        if cur is None:
+            continue
+        if upper == "BEGIN:VALARM":
+            in_alarm = True
+            continue
+        if upper == "END:VALARM":
+            in_alarm = False
+            continue
+        if in_alarm or ":" not in line:
+            continue
+
+        key_part, val = line.split(":", 1)
+        seg = key_part.split(";")
+        prop = seg[0].upper()
+        params = {}
+        for p in seg[1:]:
+            if "=" in p:
+                pk, pv = p.split("=", 1)
+                params[pk.upper()] = pv
+
+        if prop == "DTSTART":
+            cur["dtstart_raw"] = (val, params)
+        elif prop == "DTEND":
+            cur["dtend_raw"] = (val, params)
+        elif prop == "DURATION":
+            cur["duration"] = val
+        elif prop == "SUMMARY":
+            cur["summary"] = _unescape_ics_text(val)
+        elif prop == "LOCATION":
+            cur["location"] = _unescape_ics_text(val)
+        elif prop == "RRULE":
+            cur["rrule"] = val.strip()
+        elif prop == "STATUS":
+            cur["status"] = val.strip().upper()
+        elif prop == "EXDATE":
+            for item in val.split(","):
+                ex_dt, _ = _parse_ics_dt(item, params)
+                if ex_dt:
+                    cur["exdates"].add(ex_dt.date())
+
+    items = []
+    for ev in events:
+        if ev.get("status") == "CANCELLED":
+            continue
+        title = ev.get("summary", "").strip()
+        if not title or "dtstart_raw" not in ev:
+            continue
+        start_dt, is_all_day = _parse_ics_dt(*ev["dtstart_raw"])
+        if start_dt is None:
+            continue
+
+        end_dt = None
+        if "dtend_raw" in ev:
+            end_dt, _ = _parse_ics_dt(*ev["dtend_raw"])
+        elif "duration" in ev:
+            dur = _parse_ics_duration(ev["duration"])
+            if dur is not None:
+                end_dt = start_dt + dur
+        if end_dt is None:
+            end_dt = start_dt + (timedelta(days=1) if is_all_day else timedelta(hours=1))
+
+        # 判断事件是否落在 target_date
+        matched_start = None
+        if "rrule" in ev:
+            if _rrule_matches_today(ev["rrule"], start_dt, target_date, ev["exdates"]):
+                duration = end_dt - start_dt
+                matched_start = datetime(
+                    target_date.year, target_date.month, target_date.day,
+                    start_dt.hour, start_dt.minute, start_dt.second, tzinfo=TZ,
+                )
+                matched_end = matched_start + duration
+            else:
+                continue
+        else:
+            # 非重复事件：区间 [start_dt, end_dt) 与 [day_start, day_end) 有交集
+            if end_dt <= start_dt:
+                # 零时长瞬时事件
+                if start_dt.date() != target_date:
+                    continue
+            elif not (start_dt < day_end and end_dt > day_start):
+                continue
+            matched_start = start_dt
+            matched_end = end_dt
+
+        if is_all_day:
+            sort_key = (0, 0, 0)
+            time_str = "全天"
+        else:
+            if matched_start < day_start:
+                sort_key = (1, 0, 0)
+                time_str = "00:00"
+            else:
+                sort_key = (1, matched_start.hour, matched_start.minute)
+                time_str = matched_start.strftime("%H:%M")
+
+        items.append((sort_key, {
+            "time": time_str,
+            "title": title,
+            "location": ev.get("location", ""),
+            "prep": "",
+            "note": "",
+        }))
+
+    items.sort(key=lambda x: x[0])
+    return [x[1] for x in items]
+
+
+def fetch_schedule():
+    ics_url = os.environ.get("GCAL_ICS_URL", "").strip()
+    if ics_url:
+        ics_text = http_get(ics_url, timeout=20)
+        if ics_text and "BEGIN:VCALENDAR" in ics_text:
+            try:
+                return parse_ics_today(ics_text)
+            except Exception as e:
+                print(f"[warn] ICS 解析失败，回退 schedule.json: {e}", file=sys.stderr)
+        else:
+            print("[warn] GCAL_ICS_URL 拉取失败或内容无效，回退 schedule.json", file=sys.stderr)
+    return _fetch_schedule_from_json()
 
 
 # ---------------------------------------------------------------------------

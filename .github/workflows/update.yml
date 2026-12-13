@@ -2,8 +2,8 @@ name: Update dashboard data
 
 on:
   schedule:
-    # UTC 时间；对应北京时间 09:00 / 13:00 / 17:00 / 21:00
-    - cron: "0 1,5,9,13 * * *"
+    # UTC 时间；对应北京时间 09:17 / 13:17 / 17:17 / 21:17（错峰避开整点队列高峰）
+    - cron: "17 1,5,9,13 * * *"
   workflow_dispatch: {}
 
 permissions:
@@ -22,6 +22,8 @@ jobs:
           python-version: "3.12"
 
       - name: Run aggregator
+        env:
+          GCAL_ICS_URL: ${{ secrets.GCAL_ICS_URL }}
         run: python3 aggregate.py dashboard.json
 
       - name: Commit and push if changed
