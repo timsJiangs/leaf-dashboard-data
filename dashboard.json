@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13 08:55",
+  "updated_at": "2026-12-13 16:37",
   "date_label": "2026年12月13日",
   "weekday": "星期日",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "22°C",
-      "condition": "毛毛雨",
-      "range": "15° / 25°",
+      "temp": "23°C",
+      "condition": "晴",
+      "range": "16° / 23°",
       "forecast": "明日 12° / 21°",
-      "local_time": "08:45"
+      "local_time": "16:30"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "11°C",
+      "temp": "7°C",
       "condition": "晴",
-      "range": "5° / 14°",
-      "forecast": "明日 6° / 14°",
-      "local_time": "16:45"
+      "range": "6° / 14°",
+      "forecast": "明日 8° / 16°",
+      "local_time": "00:30"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "11°C",
-      "condition": "小雨",
+      "temp": "8°C",
+      "condition": "阴",
       "range": "7° / 11°",
-      "forecast": "明日 8° / 13°",
-      "local_time": "00:45"
+      "forecast": "明日 7° / 13°",
+      "local_time": "08:30"
     }
   ],
   "stocks": [
@@ -100,12 +100,12 @@
   ],
   "news": [
     {
-      "title": "英国父亲为孩子打造复古游戏主机 Skiva，用 3D 打印的 NFC 黑胶唱片实现自动存 / 读档",
-      "summary": "IT之家 12 月 13 日消息，据外媒 TweakTown 报道，英国伦敦一位父亲为孩子打造了一款复古游戏主机 Skiva。该设备以树莓派 5 为核心，使用内置 NFC 标签的…"
+      "title": "中国信通院：2026 年 11 月国内市场手机出货量 2090.3 万部，同比下降 30.7%",
+      "summary": "IT之家 12 月 13 日消息，中国信通院今日公布数据，2026 年 11 月，国内市场手机出货量 2090.3 万部，同比下降 30.7%，其中，5G 手机 1927.0 万部…"
     },
     {
-      "title": "OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主执行多步骤任务",
-      "summary": "IT之家 12 月 13 日消息，OpenAI 解释了 Codex 的“持续模式”（Persistent Mode）是如何设计来处理多步骤任务的，而无需在每一步都等待新的提示词。“…"
+      "title": "倍思飓风 8 号 200W 桌面充电站开售：自带 4 根伸缩线共 5C+1A、风冷散热，699 元",
+      "summary": "IT之家 12 月 13 日消息，倍思飓风 8 号 200W 桌面充电站现已开售，售价 699 元。倍思飓风 8 号总功率最高 200W，单口最高 140W 输出，支持 90W 小…"
     },
     {
       "title": "微视频｜“新”在中国",
