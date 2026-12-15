@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14 23:39",
-  "date_label": "2026年12月14日",
-  "weekday": "星期一",
+  "updated_at": "2026-12-16 04:20",
+  "date_label": "2026年12月16日",
+  "weekday": "星期三",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "14°C",
-      "condition": "晴",
-      "range": "14° / 22°",
-      "forecast": "明日 12° / 21°",
-      "local_time": "23:30"
+      "temp": "15°C",
+      "condition": "阴",
+      "range": "13° / 17°",
+      "forecast": "明日 13° / 17°",
+      "local_time": "04:15"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "6°C",
-      "condition": "晴",
-      "range": "5° / 16°",
-      "forecast": "明日 8° / 15°",
-      "local_time": "07:30"
+      "temp": "13°C",
+      "condition": "局部多云",
+      "range": "7° / 15°",
+      "forecast": "明日 7° / 16°",
+      "local_time": "12:15"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "12°C",
+      "temp": "13°C",
       "condition": "阴",
-      "range": "8° / 13°",
-      "forecast": "明日 12° / 14°",
-      "local_time": "15:30"
+      "range": "12° / 14°",
+      "forecast": "明日 6° / 13°",
+      "local_time": "20:15"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "23,788.20",
-      "change_pct": "+0.85%",
-      "up": true,
-      "prev_close": "23,587.96"
+      "price": "23,281.65",
+      "change_pct": "-0.12%",
+      "up": false,
+      "prev_close": "23,308.75"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "127.90",
-      "change_pct": "+0.29%",
-      "up": true,
-      "prev_close": "127.53"
+      "price": "120.42",
+      "change_pct": "-2.59%",
+      "up": false,
+      "prev_close": "123.62"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "338.00",
-      "change_pct": "-0.19%",
+      "price": "329.84",
+      "change_pct": "-0.85%",
       "up": false,
-      "prev_close": "338.65"
+      "prev_close": "332.67"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "436.85",
-      "change_pct": "-0.70%",
+      "price": "425.23",
+      "change_pct": "-0.69%",
       "up": false,
-      "prev_close": "439.91"
+      "prev_close": "428.19"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "272.19",
-      "change_pct": "+1.24%",
-      "up": true,
-      "prev_close": "268.85"
+      "price": "264.12",
+      "change_pct": "-0.93%",
+      "up": false,
+      "prev_close": "266.59"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "255.00",
-      "change_pct": "+1.03%",
+      "price": "253.54",
+      "change_pct": "+0.10%",
       "up": true,
-      "prev_close": "252.39"
+      "prev_close": "253.28"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "682.00",
-      "change_pct": "-0.70%",
-      "up": false,
-      "prev_close": "686.82"
+      "price": "664.90",
+      "change_pct": "+0.87%",
+      "up": true,
+      "prev_close": "659.14"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "363.71",
-      "change_pct": "+4.16%",
+      "price": "367.26",
+      "change_pct": "+1.29%",
       "up": true,
-      "prev_close": "349.17"
+      "prev_close": "362.57"
     }
   ],
   "news": [
     {
-      "title": "同德推出旗下首款迷你主机：RTX Spark N1X 芯片",
-      "summary": "IT之家 12 月 14 日消息，同德（Palit）今日发布旗下首款迷你主机。该产品采用英伟达 RTX Spark 芯片，预装 Windows 11 操作系统，面向开发者、内容创作…"
+      "title": "苹果 visionOS 27.4 开发者预览版 Beta 发布",
+      "summary": "IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g），本次更新距…"
     },
     {
-      "title": "快手可灵视频模型 Kling 4.5 Preview 发布：45 秒直出、新增样片模式，会员抢先体验",
-      "summary": "IT之家 12 月 14 日消息，快手可灵 AI 今晚宣布，可灵视频模型 Kling 4.5 Preview 面向会员开放体验，并向部分企业客户与开发者开放 API 接入，同时支持…"
+      "title": "苹果 macOS 27.4 开发者预览版 Beta 发布",
+      "summary": "IT之家 12 月 16 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.4 开发者预览版 Beta 更新（内部版本号：26D5036g），本次更新距离上次发布 Be…"
     },
     {
       "title": "微视频｜“新”在中国",
@@ -114,12 +114,12 @@
   ],
   "history": [
     {
-      "year": "1408",
-      "text": "世界著名百科全书《永乐大典》历时5年完工"
+      "year": "705",
+      "text": "中国第一位女皇帝武则天逝世"
     },
     {
-      "year": "1546",
-      "text": "近代天文学的始祖第谷·布拉赫出生"
+      "year": "755",
+      "text": "安史之乱爆发"
     }
   ],
   "todos": [
