@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16 20:24",
-  "date_label": "2026年12月16日",
-  "weekday": "星期三",
+  "updated_at": "2026-12-17 05:43",
+  "date_label": "2026年12月17日",
+  "weekday": "星期四",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "16°C",
-      "condition": "阴",
-      "range": "13° / 20°",
-      "forecast": "明日 13° / 20°",
-      "local_time": "20:15"
+      "temp": "14°C",
+      "condition": "大致晴朗",
+      "range": "13° / 22°",
+      "forecast": "明日 18° / 22°",
+      "local_time": "05:30"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "6°C",
-      "condition": "大致晴朗",
-      "range": "6° / 16°",
-      "forecast": "明日 8° / 15°",
-      "local_time": "04:15"
+      "temp": "14°C",
+      "condition": "晴",
+      "range": "5° / 15°",
+      "forecast": "明日 8° / 16°",
+      "local_time": "13:30"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "12°C",
-      "condition": "阴",
-      "range": "8° / 13°",
+      "temp": "8°C",
+      "condition": "毛毛雨",
+      "range": "7° / 13°",
       "forecast": "明日 6° / 10°",
-      "local_time": "12:15"
+      "local_time": "21:30"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "23,106.43",
-      "change_pct": "-0.87%",
-      "up": false,
-      "prev_close": "23,308.75"
+      "price": "23,448.50",
+      "change_pct": "+1.48%",
+      "up": true,
+      "prev_close": "23,106.43"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "119.22",
-      "change_pct": "-3.56%",
-      "up": false,
-      "prev_close": "123.62"
+      "price": "123.28",
+      "change_pct": "+3.41%",
+      "up": true,
+      "prev_close": "119.22"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "327.68",
-      "change_pct": "-1.50%",
+      "price": "326.57",
+      "change_pct": "-0.34%",
       "up": false,
-      "prev_close": "332.67"
+      "prev_close": "327.68"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "422.28",
-      "change_pct": "-1.38%",
-      "up": false,
-      "prev_close": "428.19"
+      "price": "422.29",
+      "change_pct": "+0.00%",
+      "up": true,
+      "prev_close": "422.28"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "262.57",
-      "change_pct": "-1.51%",
-      "up": false,
-      "prev_close": "266.59"
+      "price": "266.00",
+      "change_pct": "+1.31%",
+      "up": true,
+      "prev_close": "262.57"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "250.87",
-      "change_pct": "-0.95%",
+      "price": "250.29",
+      "change_pct": "-0.23%",
       "up": false,
-      "prev_close": "253.28"
+      "prev_close": "250.87"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "657.72",
-      "change_pct": "-0.22%",
-      "up": false,
-      "prev_close": "659.14"
+      "price": "677.91",
+      "change_pct": "+3.07%",
+      "up": true,
+      "prev_close": "657.72"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "366.18",
-      "change_pct": "+1.00%",
-      "up": true,
-      "prev_close": "362.57"
+      "price": "363.56",
+      "change_pct": "-0.72%",
+      "up": false,
+      "prev_close": "366.18"
     }
   ],
   "news": [
     {
-      "title": "《纳尼亚传奇：魔法师的外甥》预告发布，2027 年 4 月 2 日上线 Netflix",
-      "summary": "IT之家 12 月 16 日消息，Netflix 今日放出了奇幻电影《纳尼亚传奇：魔法师的外甥》正式预告片。Netflix 表示，这部作品是 C.S. 刘易斯《纳尼亚传奇》系列中《…"
+      "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
+      "summary": "IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻…"
     },
     {
-      "title": "漫威新片《复仇者联盟 5：毁灭之日》豆瓣开分 6.3，暂列系列最低",
-      "summary": "IT之家 12 月 16 日消息，漫威新片《复仇者联盟 5：毁灭之日》今日在中国内地正式上映，比北美提前两天。据猫眼专业版实时数据，本片票房已破 2 亿。IT之家注意到，目前本片豆…"
+      "title": "将树莓派 5 变身迷你 NAS：Pironman 5 Ultra 机箱发布",
+      "summary": "IT之家 12 月 16 日消息，一款名为 Pironman 5 Ultra 的树莓派 5 专用机箱最近在海外发布，该产品可将树莓派 5 化身成迷你 NAS 或入门级 AI 工作站…"
     },
     {
       "title": "微视频｜“新”在中国",
@@ -114,12 +114,12 @@
   ],
   "history": [
     {
-      "year": "705",
-      "text": "中国第一位女皇帝武则天逝世"
+      "year": "1830",
+      "text": "南美独立战争领袖西蒙·玻利瓦尔逝世"
     },
     {
-      "year": "755",
-      "text": "安史之乱爆发"
+      "year": "1873",
+      "text": "近代民主革命家徐锡麟出生"
     }
   ],
   "todos": [
