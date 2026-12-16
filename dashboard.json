@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16 04:20",
+  "updated_at": "2026-12-16 20:24",
   "date_label": "2026年12月16日",
   "weekday": "星期三",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "15°C",
+      "temp": "16°C",
       "condition": "阴",
-      "range": "13° / 17°",
-      "forecast": "明日 13° / 17°",
-      "local_time": "04:15"
+      "range": "13° / 20°",
+      "forecast": "明日 13° / 20°",
+      "local_time": "20:15"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "13°C",
-      "condition": "局部多云",
-      "range": "7° / 15°",
-      "forecast": "明日 7° / 16°",
-      "local_time": "12:15"
+      "temp": "6°C",
+      "condition": "大致晴朗",
+      "range": "6° / 16°",
+      "forecast": "明日 8° / 15°",
+      "local_time": "04:15"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "13°C",
+      "temp": "12°C",
       "condition": "阴",
-      "range": "12° / 14°",
-      "forecast": "明日 6° / 13°",
-      "local_time": "20:15"
+      "range": "8° / 13°",
+      "forecast": "明日 6° / 10°",
+      "local_time": "12:15"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "23,281.65",
-      "change_pct": "-0.12%",
+      "price": "23,106.43",
+      "change_pct": "-0.87%",
       "up": false,
       "prev_close": "23,308.75"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "120.42",
-      "change_pct": "-2.59%",
+      "price": "119.22",
+      "change_pct": "-3.56%",
       "up": false,
       "prev_close": "123.62"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "329.84",
-      "change_pct": "-0.85%",
+      "price": "327.68",
+      "change_pct": "-1.50%",
       "up": false,
       "prev_close": "332.67"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "425.23",
-      "change_pct": "-0.69%",
+      "price": "422.28",
+      "change_pct": "-1.38%",
       "up": false,
       "prev_close": "428.19"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "264.12",
-      "change_pct": "-0.93%",
+      "price": "262.57",
+      "change_pct": "-1.51%",
       "up": false,
       "prev_close": "266.59"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "253.54",
-      "change_pct": "+0.10%",
-      "up": true,
+      "price": "250.87",
+      "change_pct": "-0.95%",
+      "up": false,
       "prev_close": "253.28"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "664.90",
-      "change_pct": "+0.87%",
-      "up": true,
+      "price": "657.72",
+      "change_pct": "-0.22%",
+      "up": false,
       "prev_close": "659.14"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "367.26",
-      "change_pct": "+1.29%",
+      "price": "366.18",
+      "change_pct": "+1.00%",
       "up": true,
       "prev_close": "362.57"
     }
   ],
   "news": [
     {
-      "title": "苹果 visionOS 27.4 开发者预览版 Beta 发布",
-      "summary": "IT之家 12 月 16 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.4 开发者预览版 Beta 更新（内部版本号：24N5531g），本次更新距…"
+      "title": "《纳尼亚传奇：魔法师的外甥》预告发布，2027 年 4 月 2 日上线 Netflix",
+      "summary": "IT之家 12 月 16 日消息，Netflix 今日放出了奇幻电影《纳尼亚传奇：魔法师的外甥》正式预告片。Netflix 表示，这部作品是 C.S. 刘易斯《纳尼亚传奇》系列中《…"
     },
     {
-      "title": "苹果 macOS 27.4 开发者预览版 Beta 发布",
-      "summary": "IT之家 12 月 16 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.4 开发者预览版 Beta 更新（内部版本号：26D5036g），本次更新距离上次发布 Be…"
+      "title": "漫威新片《复仇者联盟 5：毁灭之日》豆瓣开分 6.3，暂列系列最低",
+      "summary": "IT之家 12 月 16 日消息，漫威新片《复仇者联盟 5：毁灭之日》今日在中国内地正式上映，比北美提前两天。据猫眼专业版实时数据，本片票房已破 2 亿。IT之家注意到，目前本片豆…"
     },
     {
       "title": "微视频｜“新”在中国",
