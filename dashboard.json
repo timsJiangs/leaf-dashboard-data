@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17 05:43",
+  "updated_at": "2026-12-17 15:18",
   "date_label": "2026年12月17日",
   "weekday": "星期四",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "14°C",
-      "condition": "大致晴朗",
-      "range": "13° / 22°",
-      "forecast": "明日 18° / 22°",
-      "local_time": "05:30"
+      "temp": "20°C",
+      "condition": "阴",
+      "range": "14° / 20°",
+      "forecast": "明日 17° / 23°",
+      "local_time": "15:15"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "14°C",
+      "temp": "8°C",
       "condition": "晴",
       "range": "5° / 15°",
-      "forecast": "明日 8° / 16°",
-      "local_time": "13:30"
+      "forecast": "明日 7° / 15°",
+      "local_time": "23:15"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "8°C",
-      "condition": "毛毛雨",
-      "range": "7° / 13°",
-      "forecast": "明日 6° / 10°",
-      "local_time": "21:30"
+      "temp": "6°C",
+      "condition": "阴",
+      "range": "5° / 10°",
+      "forecast": "明日 8° / 10°",
+      "local_time": "07:15"
     }
   ],
   "stocks": [
@@ -100,12 +100,12 @@
   ],
   "news": [
     {
-      "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
-      "summary": "IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻…"
+      "title": "《星际公民》衍生单人动作冒险游戏《42 中队》定档 2027 年 6 月 30 日发行",
+      "summary": "IT之家 12 月 17 日消息，知名众筹游戏《星际公民》(Star Citizen) 衍生的第一视角科幻题材单人动作冒险游戏《42 中队》(Squadron 42) 现已正式宣布…"
     },
     {
-      "title": "将树莓派 5 变身迷你 NAS：Pironman 5 Ultra 机箱发布",
-      "summary": "IT之家 12 月 16 日消息，一款名为 Pironman 5 Ultra 的树莓派 5 专用机箱最近在海外发布，该产品可将树莓派 5 化身成迷你 NAS 或入门级 AI 工作站…"
+      "title": "对标谷歌、苹果，Anthropic 推出 Claude 一键登录功能",
+      "summary": "IT之家 12 月 17 日消息，Anthropic 今天宣布推出“使用 Claude 登录”（Signing in with Claude）功能，让用户直接使用 Claude 账…"
     },
     {
       "title": "微视频｜“新”在中国",
