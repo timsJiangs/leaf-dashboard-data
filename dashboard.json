@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17 15:18",
+  "updated_at": "2026-12-17 23:49",
   "date_label": "2026年12月17日",
   "weekday": "星期四",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "20°C",
+      "temp": "16°C",
       "condition": "阴",
       "range": "14° / 20°",
-      "forecast": "明日 17° / 23°",
-      "local_time": "15:15"
+      "forecast": "明日 15° / 21°",
+      "local_time": "23:45"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "8°C",
-      "condition": "晴",
-      "range": "5° / 15°",
-      "forecast": "明日 7° / 15°",
-      "local_time": "23:15"
+      "temp": "9°C",
+      "condition": "阴",
+      "range": "7° / 15°",
+      "forecast": "明日 8° / 17°",
+      "local_time": "07:45"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "6°C",
+      "temp": "10°C",
       "condition": "阴",
       "range": "5° / 10°",
       "forecast": "明日 8° / 10°",
-      "local_time": "07:15"
+      "local_time": "15:45"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "23,448.50",
-      "change_pct": "+1.48%",
+      "price": "24,158.67",
+      "change_pct": "+3.03%",
       "up": true,
-      "prev_close": "23,106.43"
+      "prev_close": "23,448.50"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "123.28",
-      "change_pct": "+3.41%",
+      "price": "134.17",
+      "change_pct": "+8.83%",
       "up": true,
-      "prev_close": "119.22"
+      "prev_close": "123.28"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "326.57",
-      "change_pct": "-0.34%",
-      "up": false,
-      "prev_close": "327.68"
+      "price": "326.80",
+      "change_pct": "+0.07%",
+      "up": true,
+      "prev_close": "326.57"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "422.29",
-      "change_pct": "+0.00%",
+      "price": "437.57",
+      "change_pct": "+3.62%",
       "up": true,
-      "prev_close": "422.28"
+      "prev_close": "422.29"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "266.00",
-      "change_pct": "+1.31%",
+      "price": "277.07",
+      "change_pct": "+4.16%",
       "up": true,
-      "prev_close": "262.57"
+      "prev_close": "266.00"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "250.29",
-      "change_pct": "-0.23%",
-      "up": false,
-      "prev_close": "250.87"
+      "price": "258.25",
+      "change_pct": "+3.18%",
+      "up": true,
+      "prev_close": "250.29"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "677.91",
-      "change_pct": "+3.07%",
+      "price": "698.51",
+      "change_pct": "+3.04%",
       "up": true,
-      "prev_close": "657.72"
+      "prev_close": "677.91"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "363.56",
-      "change_pct": "-0.72%",
-      "up": false,
-      "prev_close": "366.18"
+      "price": "377.33",
+      "change_pct": "+3.79%",
+      "up": true,
+      "prev_close": "363.56"
     }
   ],
   "news": [
     {
-      "title": "《星际公民》衍生单人动作冒险游戏《42 中队》定档 2027 年 6 月 30 日发行",
-      "summary": "IT之家 12 月 17 日消息，知名众筹游戏《星际公民》(Star Citizen) 衍生的第一视角科幻题材单人动作冒险游戏《42 中队》(Squadron 42) 现已正式宣布…"
+      "title": "V社 Steam Deck 掌机迎更新：允许断网后手动切换离线模式",
+      "summary": "IT之家 12 月 17 日消息，Valve 近日为 Steam 客户端推送更新。对 Steam Deck 掌机用户来说，本次更新将允许断网后手动切换至离线模式。据了解，这项限制最…"
     },
     {
-      "title": "对标谷歌、苹果，Anthropic 推出 Claude 一键登录功能",
-      "summary": "IT之家 12 月 17 日消息，Anthropic 今天宣布推出“使用 Claude 登录”（Signing in with Claude）功能，让用户直接使用 Claude 账…"
+      "title": "Epic 游戏商城 2026 圣诞 15 连送第二弹：《沙石镇时光》24 小时内免费领，Steam 国区 98 元",
+      "summary": "IT之家 12 月 17 日消息，Epic 游戏商城 2026 年圣诞假日特惠免费游戏活动正式开启，第二款神秘游戏现已揭晓，为《沙石镇时光》，24 小时（IT之家注：12 月 18…"
     },
     {
       "title": "微视频｜“新”在中国",
