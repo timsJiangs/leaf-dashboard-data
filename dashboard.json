@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 14:35",
+  "updated_at": "2026-12-18 23:45",
   "date_label": "2026年12月18日",
   "weekday": "星期五",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "19°C",
-      "condition": "毛毛雨",
-      "range": "14° / 20°",
-      "forecast": "明日 9° / 15°",
-      "local_time": "14:30"
+      "temp": "15°C",
+      "condition": "阴",
+      "range": "15° / 22°",
+      "forecast": "明日 10° / 15°",
+      "local_time": "23:45"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "9°C",
-      "condition": "晴",
-      "range": "7° / 15°",
-      "forecast": "明日 8° / 17°",
-      "local_time": "22:30"
+      "temp": "8°C",
+      "condition": "雾",
+      "range": "6° / 15°",
+      "forecast": "明日 9° / 18°",
+      "local_time": "07:45"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
       "temp": "10°C",
-      "condition": "毛毛雨",
+      "condition": "晴",
       "range": "9° / 10°",
       "forecast": "明日 8° / 10°",
-      "local_time": "06:30"
+      "local_time": "15:45"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "24,420.18",
-      "change_pct": "+4.14%",
+      "price": "24,621.52",
+      "change_pct": "+0.82%",
       "up": true,
-      "prev_close": "23,448.50"
+      "prev_close": "24,420.18"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "137.77",
-      "change_pct": "+11.75%",
-      "up": true,
-      "prev_close": "123.28"
+      "price": "136.72",
+      "change_pct": "-0.76%",
+      "up": false,
+      "prev_close": "137.77"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "328.73",
-      "change_pct": "+0.66%",
+      "price": "334.90",
+      "change_pct": "+1.88%",
       "up": true,
-      "prev_close": "326.57"
+      "prev_close": "328.73"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "439.20",
-      "change_pct": "+4.00%",
+      "price": "447.48",
+      "change_pct": "+1.89%",
       "up": true,
-      "prev_close": "422.29"
+      "prev_close": "439.20"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "279.92",
-      "change_pct": "+5.23%",
-      "up": true,
-      "prev_close": "266.00"
+      "price": "279.35",
+      "change_pct": "-0.21%",
+      "up": false,
+      "prev_close": "279.92"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "259.43",
-      "change_pct": "+3.65%",
+      "price": "264.47",
+      "change_pct": "+1.94%",
       "up": true,
-      "prev_close": "250.29"
+      "prev_close": "259.43"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "703.80",
-      "change_pct": "+3.82%",
+      "price": "713.52",
+      "change_pct": "+1.38%",
       "up": true,
-      "prev_close": "677.91"
+      "prev_close": "703.80"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "376.03",
-      "change_pct": "+3.43%",
+      "price": "388.44",
+      "change_pct": "+3.30%",
       "up": true,
-      "prev_close": "363.56"
+      "prev_close": "376.03"
     }
   ],
   "news": [
     {
-      "title": "TrendForce 数据：全球智能手机产量 2026Q3 同比下滑 19.9%",
-      "summary": "IT之家 12 月 18 日消息，机构 TrendForce 昨日指出，全球智能手机生产总量在 2026 年第 3 季度达到 2.63 亿部，环比下滑 4.5%、同比下滑 19.9…"
+      "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
+      "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了多语言情感语音模型 IndexTTS 2.5。该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干…"
     },
     {
-      "title": "《科学》2026 十大突破：AI 变革数学居首，中国两项成果入选",
-      "summary": "IT之家 12 月 18 日消息，《科学》（Science）杂志昨日（12 月 17 日）发布博文，公布了其评选的 2026 年度十大科学突破，人工智能（AI）对数学研究的变革性影…"
+      "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
+      "summary": "IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告，92…"
     },
     {
       "title": "微视频｜“新”在中国",
