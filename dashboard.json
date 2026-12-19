@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18 23:45",
-  "date_label": "2026年12月18日",
-  "weekday": "星期五",
+  "updated_at": "2026-12-19 14:12",
+  "date_label": "2026年12月19日",
+  "weekday": "星期六",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "15°C",
-      "condition": "阴",
-      "range": "15° / 22°",
-      "forecast": "明日 10° / 15°",
-      "local_time": "23:45"
+      "temp": "14°C",
+      "condition": "毛毛雨",
+      "range": "9° / 17°",
+      "forecast": "明日 8° / 13°",
+      "local_time": "14:00"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "8°C",
-      "condition": "雾",
+      "temp": "9°C",
+      "condition": "大致晴朗",
       "range": "6° / 15°",
-      "forecast": "明日 9° / 18°",
-      "local_time": "07:45"
+      "forecast": "明日 8° / 17°",
+      "local_time": "22:00"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "10°C",
-      "condition": "晴",
-      "range": "9° / 10°",
-      "forecast": "明日 8° / 10°",
-      "local_time": "15:45"
+      "temp": "9°C",
+      "condition": "毛毛雨",
+      "range": "8° / 10°",
+      "forecast": "明日 7° / 9°",
+      "local_time": "06:00"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "24,621.52",
-      "change_pct": "+0.82%",
+      "price": "24,888.18",
+      "change_pct": "+1.92%",
       "up": true,
       "prev_close": "24,420.18"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "136.72",
-      "change_pct": "-0.76%",
-      "up": false,
+      "price": "141.22",
+      "change_pct": "+2.50%",
+      "up": true,
       "prev_close": "137.77"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "334.90",
-      "change_pct": "+1.88%",
+      "price": "337.76",
+      "change_pct": "+2.75%",
       "up": true,
       "prev_close": "328.73"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "447.48",
-      "change_pct": "+1.89%",
+      "price": "452.15",
+      "change_pct": "+2.95%",
       "up": true,
       "prev_close": "439.20"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "279.35",
-      "change_pct": "-0.21%",
-      "up": false,
+      "price": "282.49",
+      "change_pct": "+0.92%",
+      "up": true,
       "prev_close": "279.92"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "264.47",
-      "change_pct": "+1.94%",
+      "price": "264.38",
+      "change_pct": "+1.91%",
       "up": true,
       "prev_close": "259.43"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "713.52",
-      "change_pct": "+1.38%",
+      "price": "712.46",
+      "change_pct": "+1.23%",
       "up": true,
       "prev_close": "703.80"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "388.44",
-      "change_pct": "+3.30%",
+      "price": "393.33",
+      "change_pct": "+4.60%",
       "up": true,
       "prev_close": "376.03"
     }
   ],
   "news": [
     {
-      "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
-      "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了多语言情感语音模型 IndexTTS 2.5。该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干…"
+      "title": "《金融时报》评选 2026 年度人物：Anthropic 阿莫迪兄妹当选",
+      "summary": "IT之家 12 月 19 日消息，英国《金融时报》公布 2026 年度人物，AI 公司 Anthropic 的首席执行官达里奥 · 阿莫迪（Dario Amodei）与其妹妹丹妮拉…"
     },
     {
-      "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
-      "summary": "IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告，92…"
+      "title": "寄相机手机却收到电源线：王自如称自家团队的同城急送订单竟遭掉包，顺丰致歉",
+      "summary": "IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人收到的却是一…"
     },
     {
       "title": "微视频｜“新”在中国",
@@ -114,12 +114,12 @@
   ],
   "history": [
     {
-      "year": "1865",
-      "text": "美国废除奴隶制"
+      "year": "1280",
+      "text": "元朝颁行著名天文学家郭守敬的《授时历》"
     },
     {
-      "year": "1882",
-      "text": "中国近代民主革命家、军事家蔡锷出生"
+      "year": "1742",
+      "text": "瑞典著名化学家舍勒出生"
     }
   ],
   "todos": [
