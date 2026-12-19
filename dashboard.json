@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19 14:12",
+  "updated_at": "2026-12-19 22:59",
   "date_label": "2026年12月19日",
   "weekday": "星期六",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "14°C",
-      "condition": "毛毛雨",
-      "range": "9° / 17°",
-      "forecast": "明日 8° / 13°",
-      "local_time": "14:00"
+      "temp": "10°C",
+      "condition": "阴",
+      "range": "10° / 17°",
+      "forecast": "明日 7° / 14°",
+      "local_time": "22:45"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "9°C",
-      "condition": "大致晴朗",
-      "range": "6° / 15°",
-      "forecast": "明日 8° / 17°",
-      "local_time": "22:00"
+      "temp": "7°C",
+      "condition": "晴",
+      "range": "7° / 16°",
+      "forecast": "明日 7° / 15°",
+      "local_time": "06:45"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "9°C",
-      "condition": "毛毛雨",
+      "temp": "8°C",
+      "condition": "阴",
       "range": "8° / 10°",
       "forecast": "明日 7° / 9°",
-      "local_time": "06:00"
+      "local_time": "14:45"
     }
   ],
   "stocks": [
@@ -100,12 +100,12 @@
   ],
   "news": [
     {
-      "title": "《金融时报》评选 2026 年度人物：Anthropic 阿莫迪兄妹当选",
-      "summary": "IT之家 12 月 19 日消息，英国《金融时报》公布 2026 年度人物，AI 公司 Anthropic 的首席执行官达里奥 · 阿莫迪（Dario Amodei）与其妹妹丹妮拉…"
+      "title": "2026 年电竞赛事奖金榜公布：《CS2》第一、《王者荣耀》第二、《英雄联盟》PC 第三",
+      "summary": "IT之家 12 月 19 日消息，据电竞数据统计机构 Esports Charts 公布的数据，2026 年《反恐精英 2》以 3,380.942 万美元（IT之家注：现汇率约合…"
     },
     {
-      "title": "寄相机手机却收到电源线：王自如称自家团队的同城急送订单竟遭掉包，顺丰致歉",
-      "summary": "IT之家 12 月 19 日消息，王自如今天（12 月 19 日）凌晨在微博发文，称自家团队人员通过“同城急送”寄出两台云台相机、一部手机、一张车钥匙等工作物品，收件人收到的却是一…"
+      "title": "国家能源局：全年用电量预计达 10.8 万亿千瓦时再创新高，煤电发电量占比历史性降至 50% 以下",
+      "summary": "IT之家 12 月 19 日消息，12 月 18 日，2027 年全国能源工作会议在北京召开。数据显示，我国新能源装机规模预计年底将超过 21 亿千瓦，煤电发电量占比历史性降至 5…"
     },
     {
       "title": "微视频｜“新”在中国",
