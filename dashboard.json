@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20 23:15",
-  "date_label": "2026年12月20日",
-  "weekday": "星期日",
+  "updated_at": "2026-12-21 15:15",
+  "date_label": "2026年12月21日",
+  "weekday": "星期一",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "7°C",
+      "temp": "15°C",
       "condition": "晴",
-      "range": "6° / 13°",
-      "forecast": "明日 5° / 15°",
-      "local_time": "23:15"
+      "range": "6° / 15°",
+      "forecast": "明日 10° / 19°",
+      "local_time": "15:15"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "9°C",
-      "condition": "阴",
-      "range": "7° / 15°",
-      "forecast": "明日 5° / 10°",
-      "local_time": "07:15"
+      "temp": "8°C",
+      "condition": "局部多云",
+      "range": "7° / 16°",
+      "forecast": "明日 6° / 10°",
+      "local_time": "23:15"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "8°C",
+      "temp": "7°C",
       "condition": "阴",
       "range": "7° / 9°",
-      "forecast": "明日 6° / 8°",
-      "local_time": "15:15"
+      "forecast": "明日 4° / 8°",
+      "local_time": "07:15"
     }
   ],
   "stocks": [
@@ -100,12 +100,12 @@
   ],
   "news": [
     {
-      "title": "PS5 独占惊悚游戏《直到黎明 2》开发完成进厂压盘，2027 年 1 月 28 日发售",
-      "summary": "IT之家 12 月 20 日消息，Firesprite 工作室本周（12 月 17 日）宣布，惊悚游戏《直到黎明 2》已经开发完成，进入压盘阶段。IT之家了解到，《直到黎明 2》将…"
+      "title": "CounterPoint：2027 年三星电子 HBM 出货份额预计达 40%，超越 SK 海力士登顶",
+      "summary": "IT之家 12 月 21 日消息，根据 Counterpoint Research 最新预测，三星电子预计将在 2027 年以 40% 的 HBM（高带宽内存）出货份额超越 SK…"
     },
     {
-      "title": "Anthropic 宣布限制 AI 研究后，英伟达官号发文称“试图限制研究让我们感到困惑”",
-      "summary": "IT之家 12 月 20 日消息，英伟达官方 X 平台账号“NVIDIA AI”今日发文称：“试图限制研究让我们感到困惑”，并配上公司 CEO 黄仁勋此前的受访视频。黄仁勋在视频中…"
+      "title": "曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合",
+      "summary": "IT之家 12 月 21 日消息，据 Android Authority 当地时间 12 月 20 日报道，OpenAI 正在为三星 Galaxy 手机开发“Hey ChatGPT…"
     },
     {
       "title": "微视频｜“新”在中国",
@@ -114,12 +114,12 @@
   ],
   "history": [
     {
-      "year": "753",
-      "text": "唐代高僧鉴真东渡日本"
+      "year": "1897",
+      "text": "中国近代教育家罗家伦出生"
     },
     {
-      "year": "1722",
-      "text": "清朝第四位皇帝圣祖仁皇帝爱新觉罗·玄烨驾崩"
+      "year": "1908",
+      "text": "阿拉伯国家最早创办的大学——开罗大学成立"
     }
   ],
   "todos": [
