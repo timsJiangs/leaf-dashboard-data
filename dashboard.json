@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21 15:15",
-  "date_label": "2026年12月21日",
-  "weekday": "星期一",
+  "updated_at": "2026-12-22 02:57",
+  "date_label": "2026年12月22日",
+  "weekday": "星期二",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "15°C",
-      "condition": "晴",
-      "range": "6° / 15°",
-      "forecast": "明日 10° / 19°",
-      "local_time": "15:15"
+      "temp": "10°C",
+      "condition": "大致晴朗",
+      "range": "10° / 19°",
+      "forecast": "明日 16° / 24°",
+      "local_time": "02:45"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "8°C",
-      "condition": "局部多云",
-      "range": "7° / 16°",
-      "forecast": "明日 6° / 10°",
-      "local_time": "23:15"
+      "temp": "10°C",
+      "condition": "阴",
+      "range": "5° / 11°",
+      "forecast": "明日 5° / 11°",
+      "local_time": "10:45"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "7°C",
+      "temp": "9°C",
       "condition": "阴",
       "range": "7° / 9°",
-      "forecast": "明日 4° / 8°",
-      "local_time": "07:15"
+      "forecast": "明日 5° / 8°",
+      "local_time": "18:45"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "24,888.18",
-      "change_pct": "+1.92%",
+      "price": "24,958.35",
+      "change_pct": "+0.28%",
       "up": true,
-      "prev_close": "24,420.18"
+      "prev_close": "24,888.18"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "141.22",
-      "change_pct": "+2.50%",
+      "price": "141.53",
+      "change_pct": "+0.22%",
       "up": true,
-      "prev_close": "137.77"
+      "prev_close": "141.22"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "337.76",
-      "change_pct": "+2.75%",
+      "price": "341.12",
+      "change_pct": "+0.99%",
       "up": true,
-      "prev_close": "328.73"
+      "prev_close": "337.76"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "452.15",
-      "change_pct": "+2.95%",
+      "price": "459.54",
+      "change_pct": "+1.63%",
       "up": true,
-      "prev_close": "439.20"
+      "prev_close": "452.15"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "282.49",
-      "change_pct": "+0.92%",
+      "price": "289.75",
+      "change_pct": "+2.57%",
       "up": true,
-      "prev_close": "279.92"
+      "prev_close": "282.49"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "264.38",
-      "change_pct": "+1.91%",
+      "price": "268.34",
+      "change_pct": "+1.50%",
       "up": true,
-      "prev_close": "259.43"
+      "prev_close": "264.38"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "712.46",
-      "change_pct": "+1.23%",
+      "price": "723.60",
+      "change_pct": "+1.56%",
       "up": true,
-      "prev_close": "703.80"
+      "prev_close": "712.46"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "393.33",
-      "change_pct": "+4.60%",
+      "price": "393.64",
+      "change_pct": "+0.08%",
       "up": true,
-      "prev_close": "376.03"
+      "prev_close": "393.33"
     }
   ],
   "news": [
     {
-      "title": "CounterPoint：2027 年三星电子 HBM 出货份额预计达 40%，超越 SK 海力士登顶",
-      "summary": "IT之家 12 月 21 日消息，根据 Counterpoint Research 最新预测，三星电子预计将在 2027 年以 40% 的 HBM（高带宽内存）出货份额超越 SK…"
+      "title": "Epic 喜加一：《我地麻》游戏免费领取",
+      "summary": "IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》，限免截至 12 月 23 日 0:00。领取链接：《我在地…"
     },
     {
-      "title": "曝 OpenAI 为三星 Galaxy 手机开发 Hey ChatGPT 语音唤醒功能，将与多款原生应用深度整合",
-      "summary": "IT之家 12 月 21 日消息，据 Android Authority 当地时间 12 月 20 日报道，OpenAI 正在为三星 Galaxy 手机开发“Hey ChatGPT…"
+      "title": "今日冬至：岁首年近，寒冬交九之始",
+      "summary": "IT之家 12 月 22 日消息今日是是二十四节气当中的“冬至”，也是农历当中的重要节气，冬至这天，太阳运行至黄经 270°（冬至点），太阳直射地面的位置到达一年的最南端，太阳几乎…"
     },
     {
       "title": "微视频｜“新”在中国",
@@ -114,12 +114,12 @@
   ],
   "history": [
     {
-      "year": "1897",
-      "text": "中国近代教育家罗家伦出生"
+      "year": "1808",
+      "text": "贝多芬第五交响曲在维也纳剧院首演"
     },
     {
-      "year": "1908",
-      "text": "阿拉伯国家最早创办的大学——开罗大学成立"
+      "year": "1823",
+      "text": "法国昆虫学家让-亨利·卡西米尔·法布尔出生"
     }
   ],
   "todos": [
