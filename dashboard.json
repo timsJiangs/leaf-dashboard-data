@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22 15:32",
-  "date_label": "2026年12月22日",
-  "weekday": "星期二",
+  "updated_at": "2026-12-23 00:44",
+  "date_label": "2026年12月23日",
+  "weekday": "星期三",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "19°C",
-      "condition": "阴",
-      "range": "10° / 19°",
-      "forecast": "明日 17° / 24°",
-      "local_time": "15:30"
+      "temp": "15°C",
+      "condition": "局部多云",
+      "range": "14° / 24°",
+      "forecast": "明日 15° / 24°",
+      "local_time": "00:30"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
       "temp": "6°C",
       "condition": "晴",
-      "range": "6° / 12°",
+      "range": "5° / 11°",
       "forecast": "明日 6° / 12°",
-      "local_time": "23:30"
+      "local_time": "08:30"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "5°C",
-      "condition": "局部多云",
+      "temp": "7°C",
+      "condition": "晴",
       "range": "5° / 8°",
-      "forecast": "明日 5° / 12°",
-      "local_time": "07:30"
+      "forecast": "明日 6° / 12°",
+      "local_time": "16:30"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "25,017.28",
-      "change_pct": "+0.52%",
-      "up": true,
-      "prev_close": "24,888.18"
+      "price": "24,665.60",
+      "change_pct": "-1.41%",
+      "up": false,
+      "prev_close": "25,017.28"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "141.44",
-      "change_pct": "+0.16%",
-      "up": true,
-      "prev_close": "141.22"
+      "price": "135.37",
+      "change_pct": "-4.29%",
+      "up": false,
+      "prev_close": "141.44"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "342.01",
-      "change_pct": "+1.26%",
-      "up": true,
-      "prev_close": "337.76"
+      "price": "341.67",
+      "change_pct": "-0.10%",
+      "up": false,
+      "prev_close": "342.01"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "458.76",
-      "change_pct": "+1.46%",
-      "up": true,
-      "prev_close": "452.15"
+      "price": "456.88",
+      "change_pct": "-0.41%",
+      "up": false,
+      "prev_close": "458.76"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "290.16",
-      "change_pct": "+2.72%",
-      "up": true,
-      "prev_close": "282.49"
+      "price": "288.46",
+      "change_pct": "-0.59%",
+      "up": false,
+      "prev_close": "290.16"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "269.62",
-      "change_pct": "+1.98%",
+      "price": "271.40",
+      "change_pct": "+0.66%",
       "up": true,
-      "prev_close": "264.38"
+      "prev_close": "269.62"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "722.49",
-      "change_pct": "+1.41%",
+      "price": "732.72",
+      "change_pct": "+1.42%",
       "up": true,
-      "prev_close": "712.46"
+      "prev_close": "722.49"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "391.54",
+      "price": "389.74",
       "change_pct": "-0.46%",
       "up": false,
-      "prev_close": "393.33"
+      "prev_close": "391.54"
     }
   ],
   "news": [
     {
-      "title": "韩国大幅上调 2027 年经济增长预期至 3.9%，AI 芯片出口成重要驱动力",
-      "summary": "IT之家 12 月 22 日消息，据路透社今日报道，受全球 AI 芯片需求激增推动，韩国财政经济部当地时间 12 月 22 日大幅上调经济增长预期，同时宣布明年将把缩小贫富差距作为…"
+      "title": "Epic 喜加一：《抓抓地牢》游戏免费领取",
+      "summary": "IT之家 12 月 23 日消息，Epic 今日送出的游戏是采用娃娃机玩法的《抓抓地牢》（Dungeon Clawler），支持中文，一旦领取永久入库，限时 24 小时。下一款免费…"
     },
     {
-      "title": "飞利浦推出“27M4N5500VT”27 英寸显示器：2K 360Hz / FHD 480Hz / HD 710Hz 三模，1599 元",
-      "summary": "IT之家 12 月 22 日消息，飞利浦现已在京东上架“27M4N5500VT”27 英寸显示器，该机采用 2K 360Hz / FHD 480Hz / HD 710Hz 三模设计…"
+      "title": "谷歌集中清退部分 AI Pro 违规订阅用户，黑五 99 美元优惠购买后也遭退款",
+      "summary": "IT之家 12 月 22 日消息，今日有大量用户反馈称，谷歌开始集中取消部分用户的 Google AI Pro 订阅，并通过原支付渠道自动退款。有用户咨询客服后得到的解释是，如果账…"
     },
     {
       "title": "微视频｜“新”在中国",
@@ -114,12 +114,12 @@
   ],
   "history": [
     {
-      "year": "1808",
-      "text": "贝多芬第五交响曲在维也纳剧院首演"
+      "year": "208",
+      "text": "周瑜火烧赤壁"
     },
     {
-      "year": "1823",
-      "text": "法国昆虫学家让-亨利·卡西米尔·法布尔出生"
+      "year": "1777",
+      "text": "俄罗斯帝国皇帝亚历山大一世出生"
     }
   ],
   "todos": [
