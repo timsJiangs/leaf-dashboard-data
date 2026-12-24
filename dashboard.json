@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24 00:38",
+  "updated_at": "2026-12-24 15:26",
   "date_label": "2026年12月24日",
   "weekday": "星期四",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "18°C",
-      "condition": "局部多云",
-      "range": "16° / 24°",
+      "temp": "24°C",
+      "condition": "大致晴朗",
+      "range": "17° / 24°",
       "forecast": "明日 12° / 18°",
-      "local_time": "00:30"
+      "local_time": "15:15"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "5°C",
-      "condition": "晴",
-      "range": "4° / 11°",
+      "temp": "7°C",
+      "condition": "阴",
+      "range": "4° / 12°",
       "forecast": "明日 6° / 14°",
-      "local_time": "08:30"
+      "local_time": "23:15"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "12°C",
-      "condition": "局部多云",
-      "range": "6° / 12°",
-      "forecast": "明日 9° / 13°",
-      "local_time": "16:30"
+      "temp": "10°C",
+      "condition": "阴",
+      "range": "10° / 13°",
+      "forecast": "明日 13° / 14°",
+      "local_time": "07:15"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "24,841.97",
-      "change_pct": "+0.39%",
+      "price": "25,028.96",
+      "change_pct": "+1.14%",
       "up": true,
       "prev_close": "24,745.98"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "135.91",
-      "change_pct": "+0.72%",
+      "price": "140.81",
+      "change_pct": "+4.36%",
       "up": true,
       "prev_close": "134.93"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "341.30",
-      "change_pct": "-0.07%",
-      "up": false,
+      "price": "342.43",
+      "change_pct": "+0.26%",
+      "up": true,
       "prev_close": "341.54"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "457.75",
-      "change_pct": "-0.25%",
-      "up": false,
+      "price": "460.21",
+      "change_pct": "+0.28%",
+      "up": true,
       "prev_close": "458.91"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "288.16",
-      "change_pct": "-0.61%",
+      "price": "289.42",
+      "change_pct": "-0.17%",
       "up": false,
       "prev_close": "289.92"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "270.90",
-      "change_pct": "-0.71%",
-      "up": false,
+      "price": "273.24",
+      "change_pct": "+0.15%",
+      "up": true,
       "prev_close": "272.83"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "726.56",
-      "change_pct": "-0.75%",
+      "price": "730.22",
+      "change_pct": "-0.25%",
       "up": false,
       "prev_close": "732.04"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "392.83",
-      "change_pct": "+0.17%",
+      "price": "394.02",
+      "change_pct": "+0.47%",
       "up": true,
       "prev_close": "392.16"
     }
   ],
   "news": [
     {
-      "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情",
-      "summary": "IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“听说上面的表情，只有鸿蒙手机…"
+      "title": "美国东北大学研究：若游戏厂商用 AI 偷懒省钱，大多数玩家看得出也不买账",
+      "summary": "IT之家 12 月 24 日消息，据外媒 GamesRadar+ 今天（24 日）上午报道，美国东北大学进行了一项学术研究，对 Steam 平台上的 508192 条英文评测展开定…"
     },
     {
-      "title": "Epic 喜加一：《Fortune Seller》游戏免费领取",
-      "summary": "IT之家 12 月 24 日消息，Epic 今日送出的游戏是《Fortune Seller》，限免截至 12 月 25 日 0:00。领取链接：《Fortune Seller》IT…"
+      "title": "NASA MoonFall 月球无人机进展：2028 年底前赴月球南极侦察，将飞越宇航员与巡视器无法抵达地形",
+      "summary": "IT之家 12 月 24 日消息，NASA 喷气推进实验室（JPL，位于美国加利福尼亚州帕萨迪纳）12 月 23 日公布 MoonFall 月球无人机任务最新进展。该任务面向月球南…"
     },
     {
       "title": "微视频｜“新”在中国",
