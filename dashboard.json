@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25 00:29",
+  "updated_at": "2026-12-25 15:40",
   "date_label": "2026年12月25日",
   "weekday": "星期五",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "19°C",
+      "temp": "15°C",
       "condition": "阴",
       "range": "12° / 19°",
       "forecast": "明日 7° / 14°",
-      "local_time": "00:15"
+      "local_time": "15:30"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "6°C",
-      "condition": "阴",
-      "range": "5° / 14°",
-      "forecast": "明日 10° / 14°",
-      "local_time": "08:15"
+      "temp": "12°C",
+      "condition": "中雨",
+      "range": "5° / 12°",
+      "forecast": "明日 9° / 14°",
+      "local_time": "23:30"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
       "temp": "13°C",
       "condition": "阴",
-      "range": "10° / 13°",
-      "forecast": "明日 12° / 14°",
-      "local_time": "16:15"
+      "range": "12° / 14°",
+      "forecast": "明日 7° / 13°",
+      "local_time": "07:30"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "25,248.73",
-      "change_pct": "+0.88%",
+      "price": "25,187.15",
+      "change_pct": "+0.63%",
       "up": true,
       "prev_close": "25,028.96"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "143.20",
-      "change_pct": "+1.70%",
+      "price": "141.83",
+      "change_pct": "+0.72%",
       "up": true,
       "prev_close": "140.81"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "344.88",
-      "change_pct": "+0.71%",
+      "price": "345.67",
+      "change_pct": "+0.95%",
       "up": true,
       "prev_close": "342.43"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "464.01",
-      "change_pct": "+0.82%",
+      "price": "466.63",
+      "change_pct": "+1.40%",
       "up": true,
       "prev_close": "460.21"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "293.12",
-      "change_pct": "+1.28%",
+      "price": "292.91",
+      "change_pct": "+1.21%",
       "up": true,
       "prev_close": "289.42"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "274.18",
-      "change_pct": "+0.34%",
+      "price": "274.21",
+      "change_pct": "+0.35%",
       "up": true,
       "prev_close": "273.24"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "737.78",
-      "change_pct": "+1.04%",
+      "price": "736.89",
+      "change_pct": "+0.91%",
       "up": true,
       "prev_close": "730.22"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "394.80",
-      "change_pct": "+0.20%",
-      "up": true,
+      "price": "393.52",
+      "change_pct": "-0.13%",
+      "up": false,
       "prev_close": "394.02"
     }
   ],
   "news": [
     {
-      "title": "Epic 圣诞喜加一：原价 165 元《星之海：日落版》游戏免费领",
-      "summary": "IT之家 12 月 25 日消息，Epic 官方宣布，2026 年圣诞夜神秘免费游戏为《星之海：日落版》（Sea of Stars: Sunset Edition）。玩家可在 12…"
+      "title": "大众在华开发新能源车型首次出口，上汽大众 ID.ERA 9X 登陆越南",
+      "summary": "IT之家 12 月 25 日消息，上汽大众今天（25 日）上午宣布，上汽大众 ID.ERA 9X 在越南正式上市，这也是大众汽车品牌首次出口在华开发新能源车型。根据介绍，这款增程式…"
     },
     {
-      "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
-      "summary": "IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分…"
+      "title": "游戏《土豆兄弟》第三方恶意 Mod 泛滥，Steam 创意工坊暂时关闭",
+      "summary": "IT之家 12 月 25 日消息，竞技场射击轻度 ROGUE 游戏《土豆兄弟》(Brotato) 当前运营开发商 Evil Empire 表示，由于近期第三方恶意 Mod 泛滥，该…"
     },
     {
       "title": "微视频｜“新”在中国",
