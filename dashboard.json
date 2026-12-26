@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26 15:16",
+  "updated_at": "2026-12-26 23:42",
   "date_label": "2026年12月26日",
   "weekday": "星期六",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "13°C",
-      "condition": "阴",
-      "range": "7° / 14°",
+      "temp": "8°C",
+      "condition": "大致晴朗",
+      "range": "7° / 12°",
       "forecast": "明日 5° / 14°",
-      "local_time": "15:15"
+      "local_time": "23:30"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "10°C",
+      "temp": "13°C",
       "condition": "阴",
-      "range": "8° / 13°",
-      "forecast": "明日 9° / 15°",
-      "local_time": "23:15"
+      "range": "9° / 15°",
+      "forecast": "明日 7° / 12°",
+      "local_time": "07:30"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
       "temp": "12°C",
-      "condition": "阴",
-      "range": "6° / 13°",
-      "forecast": "明日 6° / 12°",
-      "local_time": "07:15"
+      "condition": "小雨",
+      "range": "7° / 13°",
+      "forecast": "明日 6° / 11°",
+      "local_time": "15:30"
     }
   ],
   "stocks": [
@@ -100,12 +100,12 @@
   ],
   "news": [
     {
-      "title": "AI 能无限自我进化吗？谷歌等机构实测 DeepSeek 等模型发现连续改进面临瓶颈，30 轮实验陷入停滞",
-      "summary": "IT之家 12 月 26 日消息，目前 Anthropic 内部几乎全部代码已由 AI 生成，所以很多人提出疑问 ——AI 智能体能否通过不断自我改进的工作方式持续升级？来自英属哥…"
+      "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
+      "summary": "IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等创意性环节，应当由人类来完成。他表示，人工智能将主要用于…"
     },
     {
-      "title": "惠科全彩电子纸及 MLED 玻璃基背板生产线项目点亮",
-      "summary": "IT之家 12 月 26 日消息，12 月 26 日，惠科全彩电子纸及 MLED 玻璃基背板项目产线在四川省绵阳市涪城区正式点亮。据介绍，从商超货架上的电子价签到会议桌上的电子桌牌…"
+      "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
+      "summary": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同…"
     },
     {
       "title": "微视频｜“新”在中国",
