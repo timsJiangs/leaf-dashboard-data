@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26 23:42",
-  "date_label": "2026年12月26日",
-  "weekday": "星期六",
+  "updated_at": "2026-12-27 15:14",
+  "date_label": "2026年12月27日",
+  "weekday": "星期日",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "8°C",
-      "condition": "大致晴朗",
-      "range": "7° / 12°",
-      "forecast": "明日 5° / 14°",
-      "local_time": "23:30"
+      "temp": "14°C",
+      "condition": "晴",
+      "range": "5° / 14°",
+      "forecast": "明日 6° / 18°",
+      "local_time": "15:00"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "13°C",
-      "condition": "阴",
-      "range": "9° / 15°",
-      "forecast": "明日 7° / 12°",
-      "local_time": "07:30"
+      "temp": "9°C",
+      "condition": "晴",
+      "range": "9° / 14°",
+      "forecast": "明日 7° / 13°",
+      "local_time": "23:00"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "12°C",
-      "condition": "小雨",
-      "range": "7° / 13°",
+      "temp": "6°C",
+      "condition": "阴",
+      "range": "6° / 11°",
       "forecast": "明日 6° / 11°",
-      "local_time": "15:30"
+      "local_time": "07:00"
     }
   ],
   "stocks": [
@@ -100,12 +100,12 @@
   ],
   "news": [
     {
-      "title": "卡普空社长辻本春弘谈 AI：角色设计、操作手感等创意性环节应由人类完成",
-      "summary": "IT之家 12 月 26 日消息，据共同社 24 日报道称，卡普空社长辻本春弘在接受采访时强调，游戏中的角色设计、操作手感等创意性环节，应当由人类来完成。他表示，人工智能将主要用于…"
+      "title": "家电巨头伊莱克斯 5 家网店遭植入“盗刷”恶意代码近 4 个月，约 1.8 万名顾客信用卡信息恐泄露",
+      "summary": "IT之家 12 月 27 日消息，据澳大利亚广播公司（ABC News）报道，家电巨头伊莱克斯集团（Electrolux Group）证实，一段旨在窃取信用卡信息的恶意代码在今年…"
     },
     {
-      "title": "华为 Mate 90 Air 推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本：新增录屏批注、随选朗读等功能",
-      "summary": "IT之家 12 月 26 日消息，华为 Mate 90 Air 今日推送鸿蒙 HarmonyOS 7.0.0.136 SP9 版本，本次更新新增录屏批注功能，边录屏边批注更直观，同…"
+      "title": "三星安卓笔记本实机照片曝光，预计采用高通骁龙 X Elite X1E-80-100 处理器",
+      "summary": "IT之家 12 月 27 日消息，据科技媒体 SammyGuru 近日报道，三星正悄悄研发搭载安卓系统的笔记本电脑，过去几周，系列产品已现身多个认证数据库。据报道，韩国安全认证平台…"
     },
     {
       "title": "微视频｜“新”在中国",
@@ -114,12 +114,12 @@
   ],
   "history": [
     {
-      "year": "1791",
-      "text": "英国数学家查尔斯·巴贝奇出生"
+      "year": "232",
+      "text": "三国时期文学家曹植逝世"
     },
     {
-      "year": "1837",
-      "text": "美国海军特级上将乔治·杜威出生"
+      "year": "1571",
+      "text": "德国天文学家开普勒出生"
     }
   ],
   "todos": [
