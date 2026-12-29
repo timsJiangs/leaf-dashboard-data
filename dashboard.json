@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29 04:00",
+  "updated_at": "2026-12-29 16:20",
   "date_label": "2026年12月29日",
   "weekday": "星期二",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "11°C",
-      "condition": "阴",
+      "temp": "21°C",
+      "condition": "局部多云",
       "range": "11° / 21°",
-      "forecast": "明日 13° / 24°",
-      "local_time": "04:00"
+      "forecast": "明日 14° / 24°",
+      "local_time": "16:15"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "12°C",
-      "condition": "阴",
-      "range": "10° / 13°",
-      "forecast": "明日 9° / 14°",
-      "local_time": "12:00"
+      "temp": "10°C",
+      "condition": "大致晴朗",
+      "range": "9° / 13°",
+      "forecast": "明日 10° / 13°",
+      "local_time": "00:15"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "9°C",
-      "condition": "大致晴朗",
-      "range": "7° / 12°",
-      "forecast": "明日 6° / 11°",
-      "local_time": "20:00"
+      "temp": "8°C",
+      "condition": "晴",
+      "range": "7° / 11°",
+      "forecast": "明日 5° / 11°",
+      "local_time": "08:15"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "25,062.64",
-      "change_pct": "-0.49%",
+      "price": "25,090.63",
+      "change_pct": "-0.38%",
       "up": false,
       "prev_close": "25,187.15"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "141.72",
-      "change_pct": "-0.08%",
-      "up": false,
+      "price": "141.85",
+      "change_pct": "+0.01%",
+      "up": true,
       "prev_close": "141.83"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "344.30",
-      "change_pct": "-0.40%",
+      "price": "343.76",
+      "change_pct": "-0.55%",
       "up": false,
       "prev_close": "345.67"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "464.48",
-      "change_pct": "-0.46%",
+      "price": "463.73",
+      "change_pct": "-0.62%",
       "up": false,
       "prev_close": "466.63"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "290.64",
-      "change_pct": "-0.77%",
+      "price": "290.16",
+      "change_pct": "-0.94%",
       "up": false,
       "prev_close": "292.91"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "273.84",
-      "change_pct": "-0.13%",
+      "price": "274.04",
+      "change_pct": "-0.06%",
       "up": false,
       "prev_close": "274.21"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "728.65",
-      "change_pct": "-1.12%",
+      "price": "729.11",
+      "change_pct": "-1.06%",
       "up": false,
       "prev_close": "736.89"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "384.13",
-      "change_pct": "-2.39%",
+      "price": "385.83",
+      "change_pct": "-1.95%",
       "up": false,
       "prev_close": "393.52"
     }
   ],
   "news": [
     {
-      "title": "Epic 喜加一：原价 198 元《异形：隔离》游戏免费领取",
-      "summary": "IT之家 12 月 29 日消息，Epic 今日送出的游戏是《异形：隔离（Alien: Isolation）》，原价 198 元，游戏不支持中文，一旦领取永久入库，限时 24 小时…"
+      "title": "客服系统遭黑客入侵，韩国食品巨头不倒翁 1621 条客户信息泄露",
+      "summary": "IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，韩国食品企业不倒翁（Ottogi）于 12 月 29 日宣布，由于呼叫中心解决方案运营商 Matr…"
     },
     {
-      "title": "索尼 A7S IV 微单谍照曝光，消息称明年 1 月发布",
-      "summary": "IT之家 12 月 28 日消息，SonyAlphaRumors 今日发布了索尼 A7S IV（A7S4）的实机泄露照片，这款新品将搭载索尼 FX5 同款传感器（有效像素数 166…"
+      "title": "阿米巴 Ferra 机箱国行上市：独特磁流体展示模块、支持 360mm 冷排，1280 元",
+      "summary": "IT之家 12 月 29 日消息，制造商 AMIIBA 阿米巴现已推出一款 Ferra 机箱，该产品提供黑白双色可选，定价为 1280 元。该机箱尺寸为 458 × 215 × 3…"
     },
     {
       "title": "微视频｜“新”在中国",
