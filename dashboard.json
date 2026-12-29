@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29 16:20",
-  "date_label": "2026年12月29日",
-  "weekday": "星期二",
+  "updated_at": "2026-12-30 01:15",
+  "date_label": "2026年12月30日",
+  "weekday": "星期三",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "21°C",
+      "temp": "15°C",
       "condition": "局部多云",
-      "range": "11° / 21°",
-      "forecast": "明日 14° / 24°",
-      "local_time": "16:15"
+      "range": "14° / 23°",
+      "forecast": "明日 17° / 25°",
+      "local_time": "01:15"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "10°C",
-      "condition": "大致晴朗",
-      "range": "9° / 13°",
-      "forecast": "明日 10° / 13°",
-      "local_time": "00:15"
+      "temp": "11°C",
+      "condition": "阴",
+      "range": "10° / 13°",
+      "forecast": "明日 9° / 13°",
+      "local_time": "09:15"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "8°C",
-      "condition": "晴",
+      "temp": "11°C",
+      "condition": "阴",
       "range": "7° / 11°",
-      "forecast": "明日 5° / 11°",
-      "local_time": "08:15"
+      "forecast": "明日 5° / 10°",
+      "local_time": "17:15"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "25,090.63",
-      "change_pct": "-0.38%",
+      "price": "24,983.87",
+      "change_pct": "-0.43%",
       "up": false,
-      "prev_close": "25,187.15"
+      "prev_close": "25,090.63"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "141.85",
-      "change_pct": "+0.01%",
-      "up": true,
-      "prev_close": "141.83"
+      "price": "140.09",
+      "change_pct": "-1.24%",
+      "up": false,
+      "prev_close": "141.85"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "343.76",
-      "change_pct": "-0.55%",
+      "price": "343.35",
+      "change_pct": "-0.12%",
       "up": false,
-      "prev_close": "345.67"
+      "prev_close": "343.76"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "463.73",
-      "change_pct": "-0.62%",
+      "price": "461.08",
+      "change_pct": "-0.57%",
       "up": false,
-      "prev_close": "466.63"
+      "prev_close": "463.73"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "290.16",
-      "change_pct": "-0.94%",
+      "price": "286.48",
+      "change_pct": "-1.27%",
       "up": false,
-      "prev_close": "292.91"
+      "prev_close": "290.16"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "274.04",
-      "change_pct": "-0.06%",
+      "price": "272.89",
+      "change_pct": "-0.42%",
       "up": false,
-      "prev_close": "274.21"
+      "prev_close": "274.04"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "729.11",
-      "change_pct": "-1.06%",
+      "price": "724.66",
+      "change_pct": "-0.61%",
       "up": false,
-      "prev_close": "736.89"
+      "prev_close": "729.11"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "385.83",
-      "change_pct": "-1.95%",
+      "price": "385.31",
+      "change_pct": "-0.13%",
       "up": false,
-      "prev_close": "393.52"
+      "prev_close": "385.83"
     }
   ],
   "news": [
     {
-      "title": "客服系统遭黑客入侵，韩国食品巨头不倒翁 1621 条客户信息泄露",
-      "summary": "IT之家 12 月 29 日消息，据韩联社于韩国标准时间 12 月 29 日报道，韩国食品企业不倒翁（Ottogi）于 12 月 29 日宣布，由于呼叫中心解决方案运营商 Matr…"
+      "title": "Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时",
+      "summary": "IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。一旦领取永久入库，限时 24 小时。下一款免费游戏将于 1…"
     },
     {
-      "title": "阿米巴 Ferra 机箱国行上市：独特磁流体展示模块、支持 360mm 冷排，1280 元",
-      "summary": "IT之家 12 月 29 日消息，制造商 AMIIBA 阿米巴现已推出一款 Ferra 机箱，该产品提供黑白双色可选，定价为 1280 元。该机箱尺寸为 458 × 215 × 3…"
+      "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
+      "summary": "IT之家 12 月 29 日消息，华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI…"
     },
     {
       "title": "微视频｜“新”在中国",
@@ -114,12 +114,12 @@
   ],
   "history": [
     {
-      "year": "1773",
-      "text": "清代政治家刘统勋逝世"
+      "year": "1691",
+      "text": "英国化学家罗伯特·波义耳逝世"
     },
     {
-      "year": "1808",
-      "text": "美国总统安德鲁·约翰逊出生"
+      "year": "1865",
+      "text": "英国作家吉卜林出生"
     }
   ],
   "todos": [
