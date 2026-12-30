@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30 15:54",
-  "date_label": "2026年12月30日",
-  "weekday": "星期三",
+  "updated_at": "2026-12-31 00:59",
+  "date_label": "2026年12月31日",
+  "weekday": "星期四",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "22°C",
-      "condition": "局部多云",
-      "range": "15° / 22°",
-      "forecast": "明日 17° / 25°",
-      "local_time": "15:45"
+      "temp": "19°C",
+      "condition": "阴",
+      "range": "17° / 25°",
+      "forecast": "明日 13° / 17°",
+      "local_time": "00:45"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "12°C",
-      "condition": "小雨",
-      "range": "10° / 13°",
+      "temp": "14°C",
+      "condition": "阴",
+      "range": "9° / 14°",
       "forecast": "明日 8° / 13°",
-      "local_time": "23:45"
+      "local_time": "08:45"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "10°C",
-      "condition": "毛毛雨",
-      "range": "5° / 11°",
-      "forecast": "明日 4° / 6°",
-      "local_time": "07:45"
+      "temp": "8°C",
+      "condition": "大致晴朗",
+      "range": "6° / 11°",
+      "forecast": "明日 4° / 7°",
+      "local_time": "16:45"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "24,936.33",
-      "change_pct": "-0.61%",
+      "price": "24,767.45",
+      "change_pct": "-0.68%",
       "up": false,
-      "prev_close": "25,090.63"
+      "prev_close": "24,936.33"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "140.11",
-      "change_pct": "-1.23%",
+      "price": "137.01",
+      "change_pct": "-2.21%",
       "up": false,
-      "prev_close": "141.85"
+      "prev_close": "140.11"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "343.40",
-      "change_pct": "-0.10%",
+      "price": "339.98",
+      "change_pct": "-1.00%",
       "up": false,
-      "prev_close": "343.76"
+      "prev_close": "343.40"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "461.84",
-      "change_pct": "-0.41%",
-      "up": false,
-      "prev_close": "463.73"
+      "price": "463.28",
+      "change_pct": "+0.31%",
+      "up": true,
+      "prev_close": "461.84"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "285.55",
-      "change_pct": "-1.59%",
+      "price": "281.63",
+      "change_pct": "-1.37%",
       "up": false,
-      "prev_close": "290.16"
+      "prev_close": "285.55"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "273.99",
-      "change_pct": "-0.02%",
+      "price": "273.08",
+      "change_pct": "-0.33%",
       "up": false,
-      "prev_close": "274.04"
+      "prev_close": "273.99"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "722.07",
-      "change_pct": "-0.97%",
+      "price": "706.72",
+      "change_pct": "-2.13%",
       "up": false,
-      "prev_close": "729.11"
+      "prev_close": "722.07"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "384.24",
-      "change_pct": "-0.41%",
-      "up": false,
-      "prev_close": "385.83"
+      "price": "385.04",
+      "change_pct": "+0.21%",
+      "up": true,
+      "prev_close": "384.24"
     }
   ],
   "news": [
     {
-      "title": "韩国拟强制车企每年接受网络安全事后审查，车主篡改汽车软件最高判 10 年",
-      "summary": "IT之家 12 月 30 日消息，据韩联社韩国时间 12 月 30 日报道，随着被称为“带轮子的电子设备”的网联汽车（Connected Car）面临日益加剧的黑客攻击与信息泄露担…"
+      "title": "4187 亿 GB！工信部披露我国今年前 11 个月移动互联网流量同比增长 16.7%",
+      "summary": "IT之家 12 月 31 日消息，据工信微报，今年前 11 个月我国移动互联网流量达 4187 亿 GB，同比增长 16.7%；11 月当月户均移动互联网接入流量 25.09GB，…"
     },
     {
-      "title": "蔚来公布两期 NOMI 相关知识产权侵权案件进展：两家企业被罚款、赔偿",
-      "summary": "IT之家 12 月 30 日消息，蔚来法务部今日发文称，公司近期注意到市场上针对 NOMI 及蔚来相关知识产权的侵权行为屡禁不止。蔚来称这类行为不仅损害公司的创新成果，还可能影响用…"
+      "title": "Epic 喜加一：类魂冒险游戏《蟹蟹寻宝奇遇》免费领，限时 24 小时",
+      "summary": "IT之家 12 月 31 日消息，Epic 今日送出的是类魂冒险游戏《蟹蟹寻宝奇遇》（Another Crab's Treasure），支持中文。一旦领取永久入库，限时 24 小时…"
     },
     {
       "title": "微视频｜“新”在中国",
@@ -114,12 +114,12 @@
   ],
   "history": [
     {
-      "year": "1691",
-      "text": "英国化学家罗伯特·波义耳逝世"
+      "year": "1600",
+      "text": "英国东印度公司成立"
     },
     {
-      "year": "1865",
-      "text": "英国作家吉卜林出生"
+      "year": "1869",
+      "text": "法国画家、野兽派创始人亨利·马蒂斯出生"
     }
   ],
   "todos": [
