@@ -1,51 +1,51 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31 00:59",
+  "updated_at": "2026-12-31 15:57",
   "date_label": "2026年12月31日",
   "weekday": "星期四",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "19°C",
-      "condition": "阴",
-      "range": "17° / 25°",
-      "forecast": "明日 13° / 17°",
-      "local_time": "00:45"
+      "temp": "25°C",
+      "condition": "晴",
+      "range": "16° / 25°",
+      "forecast": "明日 12° / 16°",
+      "local_time": "15:45"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "14°C",
+      "temp": "10°C",
       "condition": "阴",
       "range": "9° / 14°",
       "forecast": "明日 8° / 13°",
-      "local_time": "08:45"
+      "local_time": "23:45"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "8°C",
-      "condition": "大致晴朗",
-      "range": "6° / 11°",
-      "forecast": "明日 4° / 7°",
-      "local_time": "16:45"
+      "temp": "5°C",
+      "condition": "局部多云",
+      "range": "4° / 7°",
+      "forecast": "明日 2° / 5°",
+      "local_time": "07:45"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "24,767.45",
-      "change_pct": "-0.68%",
+      "price": "24,729.82",
+      "change_pct": "-0.83%",
       "up": false,
       "prev_close": "24,936.33"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "137.01",
-      "change_pct": "-2.21%",
+      "price": "136.67",
+      "change_pct": "-2.46%",
       "up": false,
       "prev_close": "140.11"
     },
@@ -60,52 +60,52 @@
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "463.28",
-      "change_pct": "+0.31%",
+      "price": "462.17",
+      "change_pct": "+0.07%",
       "up": true,
       "prev_close": "461.84"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "281.63",
-      "change_pct": "-1.37%",
+      "price": "282.05",
+      "change_pct": "-1.23%",
       "up": false,
       "prev_close": "285.55"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "273.08",
-      "change_pct": "-0.33%",
+      "price": "271.84",
+      "change_pct": "-0.78%",
       "up": false,
       "prev_close": "273.99"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "706.72",
-      "change_pct": "-2.13%",
+      "price": "705.19",
+      "change_pct": "-2.34%",
       "up": false,
       "prev_close": "722.07"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "385.04",
-      "change_pct": "+0.21%",
+      "price": "387.54",
+      "change_pct": "+0.86%",
       "up": true,
       "prev_close": "384.24"
     }
   ],
   "news": [
     {
-      "title": "4187 亿 GB！工信部披露我国今年前 11 个月移动互联网流量同比增长 16.7%",
-      "summary": "IT之家 12 月 31 日消息，据工信微报，今年前 11 个月我国移动互联网流量达 4187 亿 GB，同比增长 16.7%；11 月当月户均移动互联网接入流量 25.09GB，…"
+      "title": "以为你出车祸了：英国窃贼撞墙抢提款机被判刑，智能手表为警方送上“神助攻”",
+      "summary": "IT之家 12 月 31 日消息，英国北约克郡警方于 12 月 29 日发布案情通报，称窃贼驾驶被盗伸缩臂叉车（农用工程车辆）撞进商店，搬走装有近 3.5 万英镑（现汇率约合 29…"
     },
     {
-      "title": "Epic 喜加一：类魂冒险游戏《蟹蟹寻宝奇遇》免费领，限时 24 小时",
-      "summary": "IT之家 12 月 31 日消息，Epic 今日送出的是类魂冒险游戏《蟹蟹寻宝奇遇》（Another Crab's Treasure），支持中文。一旦领取永久入库，限时 24 小时…"
+      "title": "机械革命将推 RTX Spark 笔记本电脑，CES 2027 公布",
+      "summary": "IT之家 12 月 31 日消息，机械革命 (Mechrevo) 的 CES 2027 预热仍在继续。该品牌今日晒出了一张半透明的笔记本电脑内部结构图，中间是金属框封装中的条状长方…"
     },
     {
       "title": "微视频｜“新”在中国",
