@@ -1,127 +1,118 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31 15:57",
-  "date_label": "2026年12月31日",
-  "weekday": "星期四",
+  "updated_at": "2027-01-01 01:11",
+  "date_label": "2027年1月1日",
+  "weekday": "星期五",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "25°C",
-      "condition": "晴",
-      "range": "16° / 25°",
-      "forecast": "明日 12° / 16°",
-      "local_time": "15:45"
+      "temp": "16°C",
+      "condition": "大致晴朗",
+      "range": "12° / 16°",
+      "forecast": "明日 10° / 18°",
+      "local_time": "01:00"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "10°C",
+      "temp": "11°C",
       "condition": "阴",
-      "range": "9° / 14°",
-      "forecast": "明日 8° / 13°",
-      "local_time": "23:45"
+      "range": "9° / 13°",
+      "forecast": "明日 7° / 12°",
+      "local_time": "09:00"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "5°C",
-      "condition": "局部多云",
+      "temp": "7°C",
+      "condition": "阴",
       "range": "4° / 7°",
       "forecast": "明日 2° / 5°",
-      "local_time": "07:45"
+      "local_time": "17:00"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "24,729.82",
-      "change_pct": "-0.83%",
+      "price": "24,359.11",
+      "change_pct": "-1.50%",
       "up": false,
-      "prev_close": "24,936.33"
+      "prev_close": "24,729.82"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "136.67",
-      "change_pct": "-2.46%",
+      "price": "134.78",
+      "change_pct": "-1.38%",
       "up": false,
-      "prev_close": "140.11"
+      "prev_close": "136.67"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "339.98",
-      "change_pct": "-1.00%",
+      "price": "336.14",
+      "change_pct": "-1.13%",
       "up": false,
-      "prev_close": "343.40"
+      "prev_close": "339.98"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "462.17",
-      "change_pct": "+0.07%",
-      "up": true,
-      "prev_close": "461.84"
+      "price": "454.62",
+      "change_pct": "-1.63%",
+      "up": false,
+      "prev_close": "462.17"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "282.05",
-      "change_pct": "-1.23%",
+      "price": "278.79",
+      "change_pct": "-1.16%",
       "up": false,
-      "prev_close": "285.55"
+      "prev_close": "282.05"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "271.84",
-      "change_pct": "-0.78%",
+      "price": "267.95",
+      "change_pct": "-1.43%",
       "up": false,
-      "prev_close": "273.99"
+      "prev_close": "271.84"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "705.19",
-      "change_pct": "-2.34%",
+      "price": "694.82",
+      "change_pct": "-1.47%",
       "up": false,
-      "prev_close": "722.07"
+      "prev_close": "705.19"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "387.54",
-      "change_pct": "+0.86%",
-      "up": true,
-      "prev_close": "384.24"
+      "price": "387.34",
+      "change_pct": "-0.05%",
+      "up": false,
+      "prev_close": "387.54"
     }
   ],
   "news": [
     {
-      "title": "以为你出车祸了：英国窃贼撞墙抢提款机被判刑，智能手表为警方送上“神助攻”",
-      "summary": "IT之家 12 月 31 日消息，英国北约克郡警方于 12 月 29 日发布案情通报，称窃贼驾驶被盗伸缩臂叉车（农用工程车辆）撞进商店，搬走装有近 3.5 万英镑（现汇率约合 29…"
+      "title": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官",
+      "summary": "IT之家 12 月 31 日消息，恰逢元旦佳节，Epic 游戏商城 2026 年圣诞假期“15 连送”的最后一款神秘游戏现已揭晓，为合作射击游戏《收获日 3》（PAYDAY 3）。…"
     },
     {
-      "title": "机械革命将推 RTX Spark 笔记本电脑，CES 2027 公布",
-      "summary": "IT之家 12 月 31 日消息，机械革命 (Mechrevo) 的 CES 2027 预热仍在继续。该品牌今日晒出了一张半透明的笔记本电脑内部结构图，中间是金属框封装中的条状长方…"
+      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "summary": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与…"
     },
     {
       "title": "微视频｜“新”在中国",
       "summary": "新时代的中国，日新月异。"
     }
   ],
-  "history": [
-    {
-      "year": "1600",
-      "text": "英国东印度公司成立"
-    },
-    {
-      "year": "1869",
-      "text": "法国画家、野兽派创始人亨利·马蒂斯出生"
-    }
-  ],
+  "history": [],
   "todos": [
     {
       "label": "元旦",
