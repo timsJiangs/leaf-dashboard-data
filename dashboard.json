@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01 16:18",
-  "date_label": "2027年1月1日",
-  "weekday": "星期五",
+  "updated_at": "2027-01-02 01:24",
+  "date_label": "2027年1月2日",
+  "weekday": "星期六",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "15°C",
+      "temp": "13°C",
       "condition": "阴",
-      "range": "13° / 17°",
-      "forecast": "明日 12° / 17°",
-      "local_time": "16:15"
+      "range": "11° / 17°",
+      "forecast": "明日 8° / 18°",
+      "local_time": "01:15"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "9°C",
+      "temp": "10°C",
       "condition": "阴",
-      "range": "8° / 10°",
-      "forecast": "明日 8° / 12°",
-      "local_time": "00:15"
+      "range": "8° / 12°",
+      "forecast": "明日 7° / 12°",
+      "local_time": "09:15"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "4°C",
-      "condition": "小雨",
-      "range": "3° / 4°",
-      "forecast": "明日 2° / 6°",
-      "local_time": "08:15"
+      "temp": "3°C",
+      "condition": "阴",
+      "range": "2° / 5°",
+      "forecast": "明日 2° / 5°",
+      "local_time": "17:15"
     }
   ],
   "stocks": [
@@ -100,12 +100,12 @@
   ],
   "news": [
     {
-      "title": "空调退出 2027 年国补，格力 CMO 朱磊称有没有国补都是公平竞争",
-      "summary": "IT之家 1 月 1 日消息，12 月 31 日，格力电器 CMO 朱磊接受新京报贝壳财经记者采访时表示，对 2027 年而言，有没有国补，行业都是公平竞争。据官方公布信息，国家发…"
+      "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
+      "summary": "IT之家 1 月 1 日消息，据日本媒体 AKIBA PC Hotline! 今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支持，并扩大入门级处理器产品阵容，同时…"
     },
     {
-      "title": "东风奕派 2026 年交付整车 20.6 万辆，出口累计同比增长 12%",
-      "summary": "IT之家 1 月 1 日消息，东风奕派汽车科技公司（简称“东风奕派”）今日公布最新交付数据：2026 年累计交付整车 206,568 辆，出口累计同比增长 12%。综合IT之家此前…"
+      "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
+      "summary": "IT之家 1 月 1 日消息，奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应…"
     },
     {
       "title": "微视频｜“新”在中国",
