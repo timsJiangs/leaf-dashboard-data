@@ -1,111 +1,111 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01 01:11",
+  "updated_at": "2027-01-01 16:18",
   "date_label": "2027年1月1日",
   "weekday": "星期五",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "16°C",
-      "condition": "大致晴朗",
-      "range": "12° / 16°",
-      "forecast": "明日 10° / 18°",
-      "local_time": "01:00"
+      "temp": "15°C",
+      "condition": "阴",
+      "range": "13° / 17°",
+      "forecast": "明日 12° / 17°",
+      "local_time": "16:15"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "11°C",
+      "temp": "9°C",
       "condition": "阴",
-      "range": "9° / 13°",
-      "forecast": "明日 7° / 12°",
-      "local_time": "09:00"
+      "range": "8° / 10°",
+      "forecast": "明日 8° / 12°",
+      "local_time": "00:15"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "7°C",
-      "condition": "阴",
-      "range": "4° / 7°",
-      "forecast": "明日 2° / 5°",
-      "local_time": "17:00"
+      "temp": "4°C",
+      "condition": "小雨",
+      "range": "3° / 4°",
+      "forecast": "明日 2° / 6°",
+      "local_time": "08:15"
     }
   ],
   "stocks": [
     {
       "symbol": "NASDAQ",
       "name": "纳斯达克",
-      "price": "24,359.11",
-      "change_pct": "-1.50%",
+      "price": "24,493.17",
+      "change_pct": "-0.96%",
       "up": false,
       "prev_close": "24,729.82"
     },
     {
       "symbol": "NVDA",
       "name": "英伟达",
-      "price": "134.78",
-      "change_pct": "-1.38%",
+      "price": "134.85",
+      "change_pct": "-1.33%",
       "up": false,
       "prev_close": "136.67"
     },
     {
       "symbol": "AAPL",
       "name": "苹果",
-      "price": "336.14",
-      "change_pct": "-1.13%",
+      "price": "337.33",
+      "change_pct": "-0.78%",
       "up": false,
       "prev_close": "339.98"
     },
     {
       "symbol": "MSFT",
       "name": "微软",
-      "price": "454.62",
-      "change_pct": "-1.63%",
+      "price": "457.31",
+      "change_pct": "-1.05%",
       "up": false,
       "prev_close": "462.17"
     },
     {
       "symbol": "GOOGL",
       "name": "谷歌",
-      "price": "278.79",
-      "change_pct": "-1.16%",
+      "price": "281.25",
+      "change_pct": "-0.28%",
       "up": false,
       "prev_close": "282.05"
     },
     {
       "symbol": "AMZN",
       "name": "亚马逊",
-      "price": "267.95",
-      "change_pct": "-1.43%",
+      "price": "270.02",
+      "change_pct": "-0.67%",
       "up": false,
       "prev_close": "271.84"
     },
     {
       "symbol": "META",
       "name": "Meta",
-      "price": "694.82",
-      "change_pct": "-1.47%",
+      "price": "703.13",
+      "change_pct": "-0.29%",
       "up": false,
       "prev_close": "705.19"
     },
     {
       "symbol": "TSLA",
       "name": "特斯拉",
-      "price": "387.34",
-      "change_pct": "-0.05%",
-      "up": false,
+      "price": "389.99",
+      "change_pct": "+0.63%",
+      "up": true,
       "prev_close": "387.54"
     }
   ],
   "news": [
     {
-      "title": "Epic 新年献礼：原价 102 元《收获日 3》一周内免费领，圣诞 15 连送正式收官",
-      "summary": "IT之家 12 月 31 日消息，恰逢元旦佳节，Epic 游戏商城 2026 年圣诞假期“15 连送”的最后一款神秘游戏现已揭晓，为合作射击游戏《收获日 3》（PAYDAY 3）。…"
+      "title": "空调退出 2027 年国补，格力 CMO 朱磊称有没有国补都是公平竞争",
+      "summary": "IT之家 1 月 1 日消息，12 月 31 日，格力电器 CMO 朱磊接受新京报贝壳财经记者采访时表示，对 2027 年而言，有没有国补，行业都是公平竞争。据官方公布信息，国家发…"
     },
     {
-      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
-      "summary": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与…"
+      "title": "东风奕派 2026 年交付整车 20.6 万辆，出口累计同比增长 12%",
+      "summary": "IT之家 1 月 1 日消息，东风奕派汽车科技公司（简称“东风奕派”）今日公布最新交付数据：2026 年累计交付整车 206,568 辆，出口累计同比增长 12%。综合IT之家此前…"
     },
     {
       "title": "微视频｜“新”在中国",
