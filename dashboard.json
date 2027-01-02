@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02 15:44",
-  "date_label": "2027年1月2日",
-  "weekday": "星期六",
+  "updated_at": "2027-01-03 00:16",
+  "date_label": "2027年1月3日",
+  "weekday": "星期日",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "17°C",
+      "temp": "12°C",
       "condition": "大致晴朗",
-      "range": "11° / 17°",
-      "forecast": "明日 9° / 18°",
-      "local_time": "15:30"
+      "range": "9° / 19°",
+      "forecast": "明日 12° / 21°",
+      "local_time": "00:15"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "7°C",
+      "temp": "8°C",
       "condition": "晴",
-      "range": "7° / 11°",
-      "forecast": "明日 7° / 12°",
-      "local_time": "23:30"
+      "range": "7° / 12°",
+      "forecast": "明日 8° / 12°",
+      "local_time": "08:15"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "2°C",
+      "temp": "4°C",
       "condition": "晴",
       "range": "1° / 5°",
       "forecast": "明日 -1° / 4°",
-      "local_time": "07:30"
+      "local_time": "16:15"
     }
   ],
   "stocks": [
@@ -100,12 +100,12 @@
   ],
   "news": [
     {
-      "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
-      "summary": "IT之家 1 月 2 日消息，据《金融时报》当地时间 2026 年 12 月 28 日报道，OpenAI 正在冲刺 2027 年上半年的 IPO 计划，但部分投资人已私下讨论更换首…"
+      "title": "科学家自认研究速度不及 AI：OpenAI 已不再给智能体指定题目，允许其自主探索数学和计算机科学",
+      "summary": "IT之家 1 月 2 日消息，据《纽约时报》当地时间 2026 年 12 月 31 日报道，OpenAI 在 2026 年秋季改变了其 AI 智能体的科研方式。在 9 月宣布“解决…"
     },
     {
-      "title": "恢复出厂设置不等于删干净：回收平台未清除旧手机数据禁止再卖，新国标 1 月 1 日实施",
-      "summary": "IT之家 1 月 2 日消息，据中央广播电视总台中国之声今日报道，强制性国家标准《数据安全技术 电子产品信息清除技术要求》（GB 46864—2025）已于 1 月 1 日正式实施…"
+      "title": "只是想改个耳机设置都做不到：雷蛇用户吐槽 Win11 雷云吃掉约 17GB 内存、一度卡死、体验极差",
+      "summary": "IT之家 1 月 2 日消息，据 Wccftech，雷蛇用户 BHendo2K 今日在 Reddit 发帖吐槽，称其本来只是想修改一项耳机设置，结果雷云 4 直接卡死，相关后台进程…"
     },
     {
       "title": "微视频｜“新”在中国",
