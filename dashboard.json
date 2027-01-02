@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02 01:24",
+  "updated_at": "2027-01-02 15:44",
   "date_label": "2027年1月2日",
   "weekday": "星期六",
   "weather": [
     {
       "name": "深圳",
       "subtitle": "Shenzhen",
-      "temp": "13°C",
-      "condition": "阴",
+      "temp": "17°C",
+      "condition": "大致晴朗",
       "range": "11° / 17°",
-      "forecast": "明日 8° / 18°",
-      "local_time": "01:15"
+      "forecast": "明日 9° / 18°",
+      "local_time": "15:30"
     },
     {
       "name": "旧金山",
       "subtitle": "San Francisco",
-      "temp": "10°C",
-      "condition": "阴",
-      "range": "8° / 12°",
+      "temp": "7°C",
+      "condition": "晴",
+      "range": "7° / 11°",
       "forecast": "明日 7° / 12°",
-      "local_time": "09:15"
+      "local_time": "23:30"
     },
     {
       "name": "伦敦",
       "subtitle": "London",
-      "temp": "3°C",
-      "condition": "阴",
-      "range": "2° / 5°",
-      "forecast": "明日 2° / 5°",
-      "local_time": "17:15"
+      "temp": "2°C",
+      "condition": "晴",
+      "range": "1° / 5°",
+      "forecast": "明日 -1° / 4°",
+      "local_time": "07:30"
     }
   ],
   "stocks": [
@@ -100,12 +100,12 @@
   ],
   "news": [
     {
-      "title": "DDR5 太贵：AMD 宣布让 AM4 再战一年，2027 继续支持并扩充入门级 CPU 产品线",
-      "summary": "IT之家 1 月 1 日消息，据日本媒体 AKIBA PC Hotline! 今日报道，AMD 高管确认 2027 年将继续延长 AM4 平台支持，并扩大入门级处理器产品阵容，同时…"
+      "title": "OpenAI 被曝单季亏损 135 亿美元，有投资人私下讨论换掉 CEO 奥尔特曼",
+      "summary": "IT之家 1 月 2 日消息，据《金融时报》当地时间 2026 年 12 月 28 日报道，OpenAI 正在冲刺 2027 年上半年的 IPO 计划，但部分投资人已私下讨论更换首…"
     },
     {
-      "title": "奕境总经理曾清林谈“L3 自动驾驶”：现售车型能否升级由法规、标准和准入审查来回答",
-      "summary": "IT之家 1 月 1 日消息，奕境汽车品牌总经理曾清林 2026 年 12 月 31 日在其微博发文谈 L3 自动驾驶标准，称坚定支持 L3 相关国家标准和准入体系建设，当前阶段应…"
+      "title": "恢复出厂设置不等于删干净：回收平台未清除旧手机数据禁止再卖，新国标 1 月 1 日实施",
+      "summary": "IT之家 1 月 2 日消息，据中央广播电视总台中国之声今日报道，强制性国家标准《数据安全技术 电子产品信息清除技术要求》（GB 46864—2025）已于 1 月 1 日正式实施…"
     },
     {
       "title": "微视频｜“新”在中国",
